@@ -353,3 +353,5 @@ header .nav a,html[lang=en] header .nav a{font-size:14px}
 .quick{color:var(--text);text-shadow:0 1px 6px var(--green)}
 }
 @media(max-width:600px){.national th,.national td{font-size:14px;padding:10px 4px}.national td:first-child,.national th:first-child{width:48%}.national .filters select{width:100%;flex-basis:100%}}
+.regionTotal{margin-block:20px;background:linear-gradient(110deg,#234933bb,#2c3c2377)}
+.regionTotal .meta,.regionTotal h3{margin-bottom:0}.regionTotal .figures{padding:16px 0}

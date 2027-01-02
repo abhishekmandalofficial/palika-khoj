@@ -39,6 +39,10 @@ if __name__ == '__main__':
     assert sum(a['wards'] for a in geo['m']) == 6743
     assert len(set(hosts.values())) == len(hosts)
     assert {a.get('feed', a['slug']) for a in geo['m'] if 'web' in a} == set(hosts)
+    assert len(profiles['totals']) == 85
+    for key, (_, pop, male, female, inst) in profiles['totals'].items():
+        assert pop == male + female
+        assert pop == inst + sum(v['census'][0][1] for k, v in places.items() if key == 'NP' or k.startswith(key))
     reports = []
     for a in geo['m']:
         key = a.get('feed', a['slug'])

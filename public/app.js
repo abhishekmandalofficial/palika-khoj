@@ -1,7 +1,7 @@
 import {report} from './spending.js'
 const $=s=>document.querySelector(s),app=$('#app')
-const [geo,maps,icons,news,wards,photos,locals,{places,parties},market]=await Promise.all(['geo','maps','icons','news','wards','photos','locals','profiles','market'].map(async name=>{
- const r=await fetch(name+(name=='photos'?'.txt':'.json')+'?v=2')
+const [geo,maps,icons,news,wards,photos,locals,{places,parties,totals},market]=await Promise.all(['geo','maps','icons','news','wards','photos','locals','profiles','market'].map(async name=>{
+ const r=await fetch(name+(name=='photos'?'.txt':'.json')+'?v=3')
  return name=='photos'?(await r.text()).trim().split('\n'):r.json()
 })).catch(()=>{app.textContent='पाना लोड हुन सकेन। कृपया फेरि खोल्नुहोस्।';throw Error('Data unavailable')})
 Object.assign(maps,locals)
@@ -220,13 +220,23 @@ function winner([ne,eng,votes,party],role){
  const [np,ep]=parties[party]
  return `<div class="winner"><small>${role}</small><h3>${esc(t(ne,eng||ne))}</h3>${esc(t(np,ep||np))}<div class="gold">${votes==null?t('निर्विरोध','Unopposed'):number(votes)+t(' मत',' votes')}</div></div>`
 }
+function regionSummary(key){
+ const [hh,pop,male,female,institutional]=totals[key]
+ const metricNames=[t('जनसंख्या','Population'),t('घरपरिवार','Households'),t('महिला','Female'),t('पुरुष','Male')]
+ return `<div class="panel regionTotal">
+ <div class="sectiontop"><h3>${key==='NP'?t('नेपाल','Nepal'):name(byId[key])}</h3>${out(censusURL,t('जनगणना २०७८','Census 2021'))}</div>
+ <div class="figures">${[pop,hh,female,male].map((v,i)=>metric(metricNames[i],number(v))).join('')}</div>
+ <p class="meta">${t('यसमा संस्थामा बस्ने ','This includes ')}${number(institutional)}${t(' जना पनि छन्। जनगणनाले उनीहरूलाई जिल्लामा छुट्टै गनेकाले पालिकाको जोड फरक हुन्छ।',' people counted separately in institutions at district level, outside municipal totals.')}</p></div>`
+}
+
 function countryView(){
- return `<div class="panel national">
+ return `${regionSummary('NP')}<div class="panel national">
  <div class="sectiontop"><h2>${t('पालिकाको तथ्याङ्क','Municipal data')}</h2><button id="countryDownload" class="link">${icon('download')} CSV</button></div>
  <div class="filters">
  <label class="field">${icon('search')}<input id="placeSearch" type="search" aria-label="Municipality or district" placeholder="${t('पालिका वा जिल्ला खोज्नुहोस्','Municipality or district')}"></label>
  <select id="provinceSelect" aria-label="Province"><option value="">${t('सबै प्रदेश','All provinces')}</option>${p.map(a=>`<option value="${a.id}">${name(a)}</option>`).join('')}</select>
  <select id="topic" aria-label="Indicator">${[t('क्षेत्रगत बजेट','Sector budget'),t('क्षेत्रगत खर्च','Sector spending'),t('बजेटको खर्च प्रतिशत','Budget spent (%)'),t('प्राप्त रकम','Receipts'),t('भुक्तानी','Payments'),t('जनसंख्या','Population'),t('साक्षरता','Literacy'),t('कृषिमा काम गर्ने','Agriculture jobs'),t('इन्टरनेट भएका घर','Households with internet')].map((s,i)=>`<option value="${i}">${s}</option>`).join('')}</select></div>
+ <a href="Palika-Khoj-Data.zip" class="link" download>${icon('download')}${t('सबै पालिका, वडा र खर्चको डेटा · ZIP','All places, wards and financial data · ZIP')}</a>
  <div id="ranking"></div></div>`
 }
 function bindCountry(){
@@ -401,7 +411,7 @@ function render(reset=true){
  else if(k==='list'){
   const area=byId[id]
   if(area)h=name(area)+' · '+t('पालिका','Local units')
-  content=(area?`<div class="provinceBanner"><img src="${area.id[1]}.webp" alt=""><div>${atlas(id)}<span class="mapLabel"></span></div></div>`:'')+directory(id,arg)
+  content=(area?`<div class="provinceBanner"><img src="${area.id[1]}.webp" alt=""><div>${atlas(id)}<span class="mapLabel"></span></div></div>${regionSummary(id)}`:'')+directory(id,arg)
  }else if(k==='local'&&byId[id]?.districtId)content=local(byId[id],arg)
  else if(k==='news')content=notices(id,arg)
  else if(k==='budget')content=finances(id,arg)
