@@ -13,7 +13,7 @@ def download(url):
     return subprocess.check_output([
         'curl', '--proto', '=https', '--proto-redir', '=https', '--fail',
         '--silent', '--show-error', '--location', '--max-redirs', '3',
-        '--connect-timeout', '8', '--max-time', '24', '--max-filesize',
+        '--connect-timeout', '8', '--max-time', '12', '--max-filesize',
         '5000000', url
     ])
 
@@ -24,7 +24,7 @@ def restore(data):
     try:
         previous = json.loads(download(url))
         for key, entry in previous.items():
-            if valid_feed(key, entry) and entry['time'] > data[key]['time']:
+            if valid_feed(key, entry) and (key not in data or entry['time'] > data[key]['time']):
                 data[key] = entry
     except Exception:
         print('No previous release available. Using the checked-in snapshot.')
@@ -41,7 +41,22 @@ topics = [
 def parse(body, base):
     from bs4 import BeautifulSoup
     items = {}
-    for link in BeautifulSoup(body.decode(), 'html.parser').select('a[href]'):
+    doc = BeautifulSoup(body.decode(), 'html.parser')
+    team = []
+    for card in doc.select('.mofaga-team-card')[:7]:
+        path = card.get('href', '')
+        title = card.select_one('.card-title')
+        if not title or not re.fullmatch(r'/(?:elected-representatives|our-team)-detail/[0-9]+/', path):
+            continue
+        name = ' '.join(title.stripped_strings)
+        if not name or re.search('[0-9०-९@]', name) or len(name) > 72:
+            continue
+        for text in card.select('p.card-text'):
+            role = ' '.join(text.stripped_strings)
+            if re.fullmatch(r'(?:नगर|गाउँपालिका|गा.पा.)? *(?:उप[ -]*)?(?:प्रमुख|अध्यक्ष)|(?:नि. ?)?प्रमुख प्रशासक[िी]य अधिकृत|सूचना अधिकारी', role):
+                team.append([name, role, path])
+                break
+    for link in doc.select('a[href]'):
         path = link['href'].strip()
         if not re.match(r'^/(content/\d+/|np/notices/[^/]+)', path):
             continue
@@ -55,7 +70,7 @@ def parse(body, base):
             continue
         category = next((i for i, pattern in enumerate(topics) if re.search(pattern, title, re.I)), 4)
         items[path] = [title, base + path, category, date[1] if date else '']
-    return {'time': datetime.now(timezone.utc).isoformat(), 'items': list(items.values())}
+    return {'team': team, 'time': datetime.now(timezone.utc).isoformat(), 'items': list(items.values())}
 
 
 def fetch(key):
@@ -71,11 +86,13 @@ def fetch(key):
 
 
 if __name__ == '__main__':
+    from market import update_market
+    update_market(download, os.environ['GITHUB_REPOSITORY'] if '--restore' in sys.argv else None)
     data = read('news')
     if '--restore' in sys.argv:
         restore(data)
     else:
-        with ThreadPoolExecutor(max_workers=4) as pool:
+        with ThreadPoolExecutor(max_workers=16) as pool:
             fresh = {key: entry for key, entry in pool.map(fetch, hosts) if entry}
         if not fresh:
             sys.exit('All municipal sites unavailable. Leaving the published version in place.')

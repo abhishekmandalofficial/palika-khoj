@@ -1,0 +1,58 @@
+const {chromium}=require('playwright'), assert=require('node:assert/strict')
+;(async()=>{
+ const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox']})
+ try{
+ const page=await browser.newPage({viewport:{width:1280,height:840}})
+ const errors=[]
+ page.setDefaultTimeout(8500)
+ page.on('pageerror',e=>errors.push(e.message))
+ await page.goto((process.env.BASE_URL||'http://127.0.0.1:3024/palika-khoj/')+'#local/P2.D02.L01')
+ await page.waitForSelector('#ward')
+ assert.equal(await page.locator('#ward option').count(),26)
+ await page.selectOption('#ward','25')
+ await page.waitForSelector('.community .winner')
+ assert.match(await page.innerText('.community .winner'),/वडाध्यक्ष/)
+ await page.click('#lang')
+ assert.equal(await page.inputValue('#ward'),'25')
+ let file=page.waitForEvent('download')
+ await page.click('#downloadCensus')
+ assert.match((await file).suggestedFilename(),/Census-2021.csv/)
+ await page.click('.exports a')
+ await page.waitForSelector('.compareSelect')
+ assert.equal(await page.locator('.compareSelect').first().inputValue(),'P2.D02.L01')
+ await page.locator('.compareSelect').last().selectOption('P3.D05.L01')
+ await page.waitForURL('**/#compare/P2.D02.L01/P3.D05.L01')
+ assert.match(await page.innerText('.comparison'),/25,00,88,24,000/)
+ await page.click('nav a[href="#market"]')
+ await page.fill('#crop','आलु')
+ assert.ok(await page.locator('#prices tbody tr').count())
+ await page.selectOption('#priceOrder','1')
+ await page.fill('#crop','nosuchitem')
+ await page.waitForSelector('#prices .empty')
+ await page.click('nav a[href="#budget"]')
+ await page.click('a[href="#data"]')
+ await page.waitForSelector('#ranking tbody tr')
+ await page.selectOption('#topic','7')
+ await page.fill('#placeSearch','Pokhara')
+ assert.match(await page.innerText('#ranking'),/Pokhara/)
+ file=page.waitForEvent('download')
+ await page.click('#countryDownload')
+ assert.match((await file).suggestedFilename(),/Employed_agriculture/)
+ for(let lang of ['en','ne']){
+  if(lang==='ne')await page.click('#lang')
+  for(let width of [320,390,768,900,1120,1440]){
+   await page.setViewportSize({width,height:890})
+   for(let url of ['home','local/P4.D03.L01','local/P2.D02.L01/25','local/P7.D06.L09','compare','market','data','news/1','budget/history/P3.D05.L01']){
+    await page.evaluate(hash=>location.hash=hash,url)
+    await page.waitForTimeout(120)
+    const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)
+    if(overflow)errors.push([lang,width,url])
+    if(process.env.SHOTS&&lang==='ne'&&[390,1440].includes(width))
+     await page.screenshot({path:'../scratch/'+url.replaceAll('/','-')+width+'.png'})
+   }
+  }
+ }
+ console.log('Layout and runtime issues',errors)
+ assert.deepEqual(errors,[])
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exit(1)})
