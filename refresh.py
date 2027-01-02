@@ -70,7 +70,8 @@ def parse(body, base):
             continue
         category = next((i for i, pattern in enumerate(topics) if re.search(pattern, title, re.I)), 4)
         items[path] = [title, base + path, category, date[1] if date else '']
-    return {'team': team, 'time': datetime.now(timezone.utc).isoformat(), 'items': list(items.values())}
+    from office import office
+    return {'office': office(doc, base.split('/')[2]), 'team': team, 'time': datetime.now(timezone.utc).isoformat(), 'items': list(items.values())}
 
 
 def fetch(key):

@@ -1,5 +1,6 @@
 """Check public assets and publisher URLs before releasing a snapshot."""
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -11,8 +12,35 @@ def read(key):
     return json.loads((root / (key + '.json')).read_text())
 
 
+def valid_office(value):
+    if not isinstance(value, dict) or set(value) - {'tel', 'address', 'email', 'date', 'contact'}:
+        return False
+    if 'tel' in value and not re.fullmatch(r'0[1-9][0-9]{7}', value['tel']):
+        return False
+    if 'email' in value and not re.fullmatch(r'[\w.+-]+@[\w.-]+\.gov\.np', value['email']):
+        return False
+    return 'address' not in value or (len(value['address']) < 140 and not re.search(r'@|\d{6}', value['address']))
+
+
+def check_owner(profile):
+    for field in ('name', 'email', 'phone', 'bioNe', 'bioEn'):
+        assert isinstance(profile[field], str), field
+    assert profile['name'].strip()
+    assert not profile['email'] or re.fullmatch(r'[\w.+-]+@[\w.-]+\.[a-zA-Z]{2,}', profile['email'])
+    assert not profile['phone'] or re.fullmatch(r'\+?[0-9]{7,15}', profile['phone'])
+    assert isinstance(profile['social'], dict)
+    for label, link in profile['social'].items():
+        assert label.strip() and isinstance(link, str)
+        if link:
+            target = urlsplit(link)
+            assert link.startswith('https://') and target.hostname and not target.username
+            assert not re.search(r'[\s\\]', link)
+
+
 def valid_feed(key, group):
     if key not in hosts or not group.get('items') or not group.get('time'):
+        return False
+    if not valid_office(group.get('office', {})):
         return False
     for label, url, category, date in group['items']:
         target = urlsplit(url)
@@ -24,12 +52,17 @@ def valid_feed(key, group):
 
 
 if __name__ == '__main__':
+    check_owner(read('owner'))
     geo = read('geo')
+    offices = read('offices')
+    assert set(offices) <= {x['id'] for x in geo['m'] if x.get('web')}
+    for key, entry in offices.items():
+        assert valid_office(entry), key
     assert [len(geo[k]) for k in 'pdm'] == [7, 77, 753]
     assert set(read('locals')) == {x['id'] for x in geo['m']}
     assert set(read('maps')) == {x['id'] for k in 'pd' for x in geo[k]}
     assert len(read('wards')) == 33
-    for asset in ['index.html', 'app.js', 'style.css', 'dawn.webp', 'night.webp', 'terrain.webp', 'anek.woff2',
+    for asset in ['index.html', 'app.js', 'style.css', 'civic.css', 'office.webp', 'dawn.webp', 'night.webp', 'terrain.webp', 'anek.woff2',
                   'manrope.woff2', 'photos.txt', 'mark.svg', 'noise.svg', 'licenses.txt',
                   'spending.js', 'icons.json'] + [f'{i}.webp' for i in range(8)]:
         assert (root / asset).stat().st_size > 0, asset

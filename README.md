@@ -57,3 +57,13 @@ The homepage has separate AI-generated dawn and night illustrations. The first v
 Press `/` on the homepage to focus search. Use the up and down arrows to navigate matches, Enter to open one, or Escape to dismiss the list. The saved page shows recent notices from selected municipalities. The province map and the text directory provide alternative navigation routes.
 
 For the browser checks, run `node theme-qa.cjs` alongside the other two QA scripts. It exercises color scheme defaults and persistence, filtering, keyboard navigation, saving, the mobile menu and language switching.
+
+## Public profile
+
+The site owner can [edit public/owner.json](https://github.com/abhishekmandalofficial/palika-khoj/edit/main/public/owner.json) using GitHub. Only repository writers can publish changes to main. Everything in this file and its history is public. Use empty strings to hide optional contact, biography or social fields. Social profile links must use HTTPS. Never store a password, access token or private phone number here. The Pages workflow validates the file before publication.
+
+## Office contacts and service guides
+
+The office directory uses public municipality website footers. To rebuild the baseline, run `python office.py /path/to/snapshots` with a directory of municipal HTML files named by the host prefix in hosts.json. The scheduled job also reads contacts during successful notice checks. The date is the snapshot date, not the date an office changed its contact. Only public office landlines and government email addresses are listed. Guide checklists are for common cases. Each guide links to its official source. The mountain and office illustrations are AI-generated.
+
+To test the civic UI, set BASE_URL to a locally served copy of public/ and run `node civic-qa.cjs` with Playwright and Chromium installed.

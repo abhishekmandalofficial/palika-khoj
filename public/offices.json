@@ -1,0 +1,3460 @@
+{
+ "P1.D01.L03": {
+  "address": "बालंखा, भोजपुर",
+  "email": "info@aamchowkmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D01.L04": {
+  "address": "प्याउली, भोजपुर",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D01.L05": {
+  "address": "घोडेटार, भोजपुर।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D01.L06": {
+  "address": "च्याङ्ग्रे-३, भोजपुर",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D01.L07": {
+  "address": "बैकुण्ठे, भोजपुर",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D01.L09": {
+  "address": "अन्नपूर्ण भोजपुर",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D02.L01": {
+  "address": "धनकुटा-०५, कोशी नेपाल ।",
+  "tel": "026522119",
+  "email": "info@dhankutamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D02.L02": {
+  "address": "जितपुर, धनकुटा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D02.L03": {
+  "address": "पाख्रीबास, धनकुटा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D02.L04": {
+  "address": "राजारानी, धनकुटा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D02.L07": {
+  "address": "भेडेटार, धनकुटा",
+  "tel": "025400058",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D03.L01": {
+  "address": "देउमाई नगरपालिका वडा नं ४, मंगलबारे इलाम",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D03.L03": {
+  "address": "शितली, इलाम, कोशी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D03.L05": {
+  "address": "चुलाचुली ०४, आईतबारे",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D03.L07": {
+  "address": "इभाङ, इलाम",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D03.L08": {
+  "address": "कोशी प्रदेश, ईलाम, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D03.L09": {
+  "address": "पहरीगाउँ,इलाम",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D03.L10": {
+  "address": "माबुमोड, देउराली, इलाम",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L01": {
+  "address": "शनिश्चरे, झापा",
+  "email": "info@arjundharamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L02": {
+  "address": "भद्रपुर-६, झापा, कोशी प्रदेश",
+  "tel": "023521781",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L03": {
+  "address": "कोशी प्रदेश, झापा, बिर्तामोड ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L04": {
+  "address": "दमक, झापा, कोशी प्रदेश, नेपाल",
+  "tel": "023597000",
+  "email": "info@damakmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L05": {
+  "address": "गौरादह झापा",
+  "tel": "023597006",
+  "email": "info@gauradahamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L06": {
+  "address": "नगरकार्यपालिकाको कार्यलय, जामुनवारी झापा",
+  "tel": "023401144",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L07": {
+  "address": "मेचीनगर-७, इटाभट्टा चोक, झापा जिल्ला, कोशी प्रदेश",
+  "email": "info@mechinagarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L08": {
+  "address": "ब्याङ्गडाँडा, झापा, कोशी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L09": {
+  "address": "चकचकी, झापा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L10": {
+  "address": "बुधवारे - झापा",
+  "tel": "023555044",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L11": {
+  "address": "गौरीगञ्ज, झापा, कोशी प्रदेश, नेपाल",
+  "email": "info@gaurigunjmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L12": {
+  "address": "कोशी प्रदेश, जलथल झापा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L13": {
+  "address": "टाघनडुब्बा, झापा",
+  "email": "info@jhapamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L14": {
+  "address": "बनियानी, झापा",
+  "email": "info@kachankawalmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D04.L15": {
+  "address": "तोपगाछी, झापा, कोशी प्रदेश",
+  "tel": "023475081",
+  "email": "info@kamalmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D05.L01": {
+  "address": "दिक्तेल, खोटाङ",
+  "tel": "036420204",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P1.D05.L03": {
+  "address": "कोशी प्रदेश, ऐसेलुखर्क, खोटाङ",
+  "tel": "036411103",
+  "email": "info@aiselukharkamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D05.L04": {
+  "address": "बाघखोर भन्ज्याङ, खोटाङ, कोशी प्रदेश, नेपाल",
+  "email": "info@barahapokharimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D05.L06": {
+  "address": "चिसापानी, खोटाङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D05.L07": {
+  "address": "बाक्सिला, खोटाङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D05.L08": {
+  "address": "खोटेहाङ-७,खोटाङ,कोशी प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D05.L09": {
+  "address": "हरमटार, कुभिण्डे, खोटाङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L01": {
+  "address": "विराटनगर-२, मोरंग,कोशी प्रदेश",
+  "tel": "021577388",
+  "email": "info@biratnagarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L02": {
+  "address": "बेलबारी, मोरङ",
+  "tel": "021434259",
+  "email": "info@belbarimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L03": {
+  "address": "कोशी प्रदेश, नेपाल",
+  "tel": "021560554",
+  "email": "info@letangmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L05": {
+  "address": "कोशी प्रदेश, मोरंग, रंगेली ७",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L06": {
+  "address": "सिजुवा,  मोरङ, कोशी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L07": {
+  "address": "कोशि प्रदेश, मोरंग, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L08": {
+  "address": "विराटचोक, मोरङ, कोशी प्रदेश, नेपाल",
+  "email": "info@sundarharaichamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L09": {
+  "address": "उर्लाबारी-०४, मोरङ, कोशी प्रदेश, नेपाल",
+  "tel": "021543698",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L11": {
+  "address": "कोशी प्रदेश,मोरङ,नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L13": {
+  "address": "मझारे मोरङ्ग",
+  "tel": "021591155",
+  "email": "info@jahadamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L14": {
+  "address": "भौंसाबारी, मोरङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L15": {
+  "address": "कटहरी, मोरङ",
+  "email": "info@kataharimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L16": {
+  "address": "केराबारी-१०, मोरङ जिल्ला, कोशी प्रदेश, नेपाल",
+  "email": "info@kerabarimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D06.L17": {
+  "address": "मधुमल्ला मोरङ",
+  "tel": "021400001",
+  "email": "info@miklajungmunmorang.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D07.L01": {
+  "address": "ओखलढुङ्गा",
+  "tel": "037520213",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D07.L02": {
+  "address": "कालिका, ओखलढुंगा",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P1.D07.L03": {
+  "address": "ओखलढुंगा,  कोशी प्रदेश",
+  "email": "info@chishankhugadhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D07.L04": {
+  "address": "खिजीफलाटे,ओखलढुङ्गा",
+  "email": "info@khijidembamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D07.L05": {
+  "address": "यसम-४, ओखलढुङ्गा, कोशी प्रदेश, नेपाल",
+  "email": "info@likhumunokhaldhunga.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D07.L06": {
+  "address": "मानेभन्ज्याङ-५, ओखलढुंगा,कोशी प्रदेश ,नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D07.L07": {
+  "address": "प्राप्चा, ओखलढुङ्गा",
+  "tel": "037590310",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D07.L08": {
+  "address": "मुलखर्क, ओखलढुङ्‍गा, कोशी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D08.L01": {
+  "tel": "024522107",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D08.L03": {
+  "address": "कुम्मायक-१, यासोक, पाँचथर, कोशी प्रदेश",
+  "tel": "024413061",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D08.L04": {
+  "address": "रवि, पाँचथर",
+  "email": "info@miklajungmunpanchthar.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D08.L06": {
+  "address": "फाक्तेप, पाँचथर",
+  "email": "info@phalgunandamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D08.L07": {
+  "address": "मौवा,  पाँचथर, काेशी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D09.L01": {
+  "address": "कोशी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D09.L02": {
+  "address": "मुडेशनिश्चरे, सङ्‍खुवासभा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D09.L03": {
+  "address": "खाँदबारी १, सङ्खुवासभा, कोशी प्रदेश।",
+  "tel": "029560141",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D09.L05": {
+  "address": "वाना, सङ्‍खुवासभा",
+  "tel": "029411083",
+  "email": "info@panchkhapanmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D09.L06": {
+  "address": "हटिया, सङ्खुवासभा, कोशी प्रदेश, नेपाल।",
+  "email": "info@bhotkholamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D09.L07": {
+  "address": "चिचिला, कोशी प्रदेश, संखुवासभा, नेपाल",
+  "tel": "021620770",
+  "date": "2026-12-26",
+  "email": "info@chichilamun.gov.np",
+  "contact": true
+ },
+ "P1.D10.L01": {
+  "address": "सोलुदुधकुण्ड नगरपालिका सल्लेरी -५, सोलुखुम्बु ,  कोशी प्रदेश नेपाल ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D10.L03": {
+  "address": "चौलाखर्क, सोलुखुम्बु",
+  "email": "info@likhupikemun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D10.L08": {
+  "address": "मुक्ली-६, सोलुखुम्बु, कोशी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D11.L02": {
+  "address": "इटहरी-६, सुनसरी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D11.L03": {
+  "address": "चक्रघट्टी, सुनसरी, कोशी प्रदेश नेपाल",
+  "tel": "025551147",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D11.L05": {
+  "address": "इनरुवा, सुनसरी, कोशी प्रदेश, नेपाल",
+  "email": "info@inaruwamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D11.L06": {
+  "address": "कोशी प्रदेश, झुम्का, सुनसरी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D11.L08": {
+  "address": "चिरौली, सुनसरी,  कोशी प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D11.L09": {
+  "address": "देवानगञ्ज  सुनसरी,  कोशी प्रदेश, नेपाल",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P1.D11.L11": {
+  "address": "हरिनगरा, सुनसरी, कोशी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D11.L12": {
+  "address": "बद्रीपुल, सुनसरी , कोशी प्रदेश,नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D12.L04": {
+  "address": "सान्थाक्रा, ताप्लेजुङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D12.L05": {
+  "address": "थलङ, ताप्लेजुङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D12.L07": {
+  "address": "तापेथोक, ताप्लेजुङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D13.L04": {
+  "address": "शुक्रबारे, तेह्रथुम, कोशी प्रदेश, नेपाल",
+  "tel": "026420099",
+  "email": "info@chhatharmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D13.L06": {
+  "address": "पोक्लावाङ्ग तेह्रथुम",
+  "email": "info@phedapmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D14.L01": {
+  "address": "रामपुर, उदयपुर",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D14.L02": {
+  "address": "बेल्टार, उदयपुर कोशी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D14.L03": {
+  "address": "कटारी-४, उदयपुर, कोशी प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D14.L04": {
+  "address": "त्रियुगा १०, बोक्से,गाईघाट,उदयपुर कोशी प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P1.D14.L05": {
+  "address": "कोशी प्रदेश, बाराहा, उदयपुर",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P1.D14.L08": {
+  "address": "उदयपुरगढी, उदयपुर",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D01.L01": {
+  "address": "जीतपुरसिमरा-७, बारा, मधेश प्रदेश, नेपाल",
+  "email": "info@jeetpursimaramun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D01.L02": {
+  "address": "कलैया-५, बारा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D01.L03": {
+  "address": "कोल्हवी, बारा जिल्ला , मधेश प्रदेश।",
+  "tel": "053410114",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D01.L06": {
+  "address": "बेनौली, बारा ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D01.L10": {
+  "address": "विश्रामपुर बारा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D01.L11": {
+  "address": "पिप्राढी गोठ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D01.L12": {
+  "address": "करैया, बारा, मधेश प्रदेश",
+  "email": "info@karaiyamaimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D01.L13": {
+  "address": "लिपनीमाल बारा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D01.L14": {
+  "address": "फेटा ०३ , बारा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D01.L15": {
+  "address": "प्रसौनी, बारा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D01.L16": {
+  "address": "कवहीगोठ, बारा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D02.L02": {
+  "address": "तिनकौरिया, धनुषा",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D02.L04": {
+  "address": "धनुषाधाम, धनुषा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D02.L05": {
+  "address": "वीरेन्द्रबजार, धनुषा",
+  "tel": "041427029",
+  "email": "info@ganeshmancharnathmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D02.L08": {
+  "address": "ढल्केवर, धनुषा, मधेश प्रदेश, नेपाल",
+  "email": "info@mithilamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D02.L09": {
+  "address": "तारापट्टी, धनुषा (मधेश प्रदेश), नेपाल",
+  "email": "info@mithilabiharimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D02.L10": {
+  "contact": true
+ },
+ "P2.D02.L14": {
+  "address": "धनुषा,मधेश प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D02.L15": {
+  "address": "गाउँ कार्यपालिकाको कार्यालय धनुषा, मधेश प्रदेश",
+  "email": "info@dhanaujimun.gov.np",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D02.L17": {
+  "address": "मदेश प्रदेश, धनुषा, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D02.L18": {
+  "address": "तुलसियाही जब्दी, धनुषा ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D03.L02": {
+  "address": "बलवा महोत्तरी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D03.L03": {
+  "address": "नगर कार्यपालिकाको कार्यालय,बर्दिबास, महोत्तरी",
+  "email": "info@bardibasmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D03.L04": {
+  "address": "भंगहा न.पा.-५, महोत्तरी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D03.L05": {
+  "address": "गौशाला-४, महोत्तरी",
+  "tel": "044556139",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D03.L06": {
+  "address": "जलेश्वर, महोत्तरी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D03.L07": {
+  "address": "लोहारपट्टी, महोत्तरी",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D03.L08": {
+  "address": "मनरा, महोत्तरी, मधेश प्रदेश",
+  "email": "info@manarashiswamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D03.L09": {
+  "address": "धिरापुर, महोत्तरी",
+  "email": "info@matihanimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D03.L10": {
+  "address": "महोत्तरी, नेपाल ।",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D03.L11": {
+  "address": "मधेश प्रदेश, नेपाल",
+  "email": "info@ekdaramun.gov.np",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D03.L12": {
+  "address": "महोत्तरी, महोत्तरी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D03.L13": {
+  "address": "पिपरा,महोत्तरी, मधेश प्रदेश",
+  "tel": "044548047",
+  "email": "info@pipramun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D04.L01": {
+  "address": "वीरगंज-१०, पर्सा, मधेश प्रदेश",
+  "email": "info@birgunjmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D04.L03": {
+  "address": "हरपुर,पर्सा, मधेश प्रदेश,नेपाल",
+  "email": "info@parsagadhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D04.L07": {
+  "address": "धोबीनी गा.पा. - ४, लंगडी, पर्सा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D04.L11": {
+  "address": "पकहाँ मैनपुर, पर्सा    मधेश प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D04.L13": {
+  "address": "सखुवा प्रसौनी, पर्सा, मधेश प्रदेश, नेपाल",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D04.L14": {
+  "address": "ठोरी गा.पा. - ४, घ्याङ्गडाँडा, पर्सा",
+  "email": "info@thorimun.gov.np",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D05.L01": {
+  "address": "सरमुजवा , रौतहट",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D05.L03": {
+  "address": "रौतहट, मधेश प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D05.L04": {
+  "address": "प्रेमपुर गाेनाही, राैतहट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D05.L06": {
+  "address": "गौर, रौतहट",
+  "tel": "055521634",
+  "email": "info@gaurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D05.L07": {
+  "contact": true
+ },
+ "P2.D05.L08": {
+  "address": "गरुडा, रौतहट",
+  "email": "info@garudamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D05.L09": {
+  "address": "औरैया, रौतहट",
+  "email": "info@ishnathmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D05.L10": {
+  "contact": true
+ },
+ "P2.D05.L11": {
+  "address": "माधोपुर,रौतहट",
+  "email": "info@madhavnarayanmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D05.L12": {
+  "address": "मौलापुर नगरपालिका, पतौरा-०५, रौतहट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D05.L13": {
+  "address": "लौकाहा, रौतहट",
+  "email": "info@parohamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D05.L14": {
+  "address": "लक्ष्मीनिया (दो.) रौतहट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D05.L15": {
+  "address": "राजदेवी, रौतहट, मधेश प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D05.L17": {
+  "address": "गंगा पिपरा, रौतहट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D05.L18": {
+  "address": "सरुअठा, रौतहट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D06.L03": {
+  "address": "हनुमाननगर ,सप्तरी,मधेश प्रदेश",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D06.L04": {
+  "address": "कंचनपुर,सप्तरी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D06.L05": {
+  "address": "मधेश प्रदेश, कल्याणपुर, सप्तरी",
+  "tel": "031540054",
+  "email": "info@khadakmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D06.L06": {
+  "address": "राजविराज-७, सप्तरी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D06.L08": {
+  "address": "कठौना,सप्तरी",
+  "tel": "031410111",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D06.L09": {
+  "address": "मधुपट्टी,सप्तरी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D06.L11": {
+  "address": "गाउँ कार्यपालिकाको कार्यालय मल्हनियाँ, सप्तरी, मधेश प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D06.L12": {
+  "address": "विष्णुपुर, सप्तरी, मधेश प्रदेश, नेपाल",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D06.L13": {
+  "address": "छिन्नमस्ता सखडा, सप्तरी",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D06.L14": {
+  "address": "बथनाहा सप्तरी, मधेश प्रदेश",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D06.L15": {
+  "address": "नर्घो, सप्तरी, मधेश प्रदेश, नेपाल",
+  "email": "info@rajgadhmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D06.L17": {
+  "address": "तिलाठी,सप्तरी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D06.L18": {
+  "address": "गोईठी, सप्तरी",
+  "email": "info@tirahutmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D07.L04": {
+  "address": "गोडैता , सर्लाही मधेश प्रदेश नेपाल",
+  "email": "info@godaitamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D07.L05": {
+  "address": "हरिपुर, सर्लाही",
+  "tel": "046411031",
+  "email": "info@haripurmun.gov.np",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D07.L06": {
+  "address": "नगर कार्यपालिकाको कार्यालय, हरिपुर्वा-५, सर्लाही, मधेश प्रदेश, नेपाल",
+  "email": "info@haripurwamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D07.L07": {
+  "address": "हरिवन सर्लाही, मधेश प्रदेश ।",
+  "email": "info@harionmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D07.L08": {
+  "contact": true
+ },
+ "P2.D07.L09": {
+  "address": "कविलासी सर्लाही, मधेश प्रदेश |",
+  "email": "info@kawilasimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D07.L10": {
+  "address": "लालबन्दी सर्लाही",
+  "tel": "046501100",
+  "email": "info@lalbandimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D07.L12": {
+  "address": "भवानीपुर, सर्लाही, मधेश प्रदेश",
+  "email": "info@basbariyamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D07.L13": {
+  "address": "सिमरा, सर्लाही, मधेश प्रदेश  , नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D07.L14": {
+  "address": "ब्रह्‍मपुरी, सर्लाही,  मधेश प्रदेश,  नेपाल ।",
+  "email": "info@brahmapurimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D07.L17": {
+  "address": "Dhankaul West, Sarlahi, Madhesh Provinance",
+  "email": "info@dhankaulmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D07.L18": {
+  "email": "info@kaudenamun.gov.np"
+ },
+ "P2.D07.L20": {
+  "address": "रामनगर, सर्लाही, मधेश प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D08.L01": {
+  "address": "धनगढी, सिराहा, मधेश प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D08.L02": {
+  "address": "मधेश प्रदेश, सिरहा जिल्ला, गोलबजार न.पा.-६",
+  "email": "info@golbazarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D08.L03": {
+  "contact": true
+ },
+ "P2.D08.L05": {
+  "address": "लहान, सिराहा, मधेश प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "email": "info@lahanmun.gov.np",
+  "contact": true
+ },
+ "P2.D08.L06": {
+  "address": "मिर्चैया,सिराहा,मधेश प्रदेश,नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D08.L07": {
+  "address": "सिरहा, मधेश प्रदेश, नेपाल",
+  "email": "info@sirahamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D08.L10": {
+  "address": "औरही-५,सिरहा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D08.L12": {
+  "address": "भगवानपुर, सिरहा, मधेश प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D08.L13": {
+  "address": "विष्णुपुर प्र.म., सिरहा,मधेश प्रदेश, नेपाल",
+  "email": "info@bishnupurmunsiraha.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P2.D08.L15": {
+  "address": "गाउँ कार्यपालिकाको कार्यालय नरहा",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P2.D08.L16": {
+  "address": "नवराजपुर सिरहा , मधेस प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D01.L01": {
+  "address": "भक्तपुर नपा–२, ब्यासी,  भक्तपुर, बागमती प्रदेश, नेपाल",
+  "email": "info@bhaktapurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D01.L02": {
+  "address": "खरिपाटी, भक्तपुर",
+  "tel": "016614809",
+  "email": "info@changunarayanmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D01.L03": {
+  "address": "थिमि, भक्तपुर, बागमती प्रदेश, नेपाल",
+  "email": "info@madhyapurthimimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D01.L04": {
+  "address": "कटुञ्जे, भक्तपुर",
+  "tel": "016619625",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D02.L02": {
+  "address": "रेडक्रसग्राम, चितवन, बागमती प्रदेश, नेपाल",
+  "email": "info@kalikamunchitwan.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D02.L04": {
+  "address": "बसन्तपुर, चितवन",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D02.L06": {
+  "address": "बकुलहर, चितवन, बागमती प्रदेश, नेपाल",
+  "email": "info@ratnanagarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D02.L07": {
+  "address": "कुरिनटार, चितवन।",
+  "tel": "056410111",
+  "email": "info@ichchhakamanamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D03.L01": {
+  "address": "जुगेडी,धादिङ",
+  "email": "info@dhunibeshimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D03.L02": {
+  "address": "धादिङ बेसी,धादिङ",
+  "tel": "010520568",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D03.L03": {
+  "address": "गाउँ कार्यपालिकाको कार्यालय,विशालटार, धादिङ, बाागमती प्रदेश, नेपाल",
+  "email": "info@benighatrorangmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D03.L04": {
+  "address": "गजुरी-१, धादिङ, बागमती प्रदेश, नेपाल",
+  "email": "info@gajurimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D03.L05": {
+  "address": "बैरेनी, धादिङ, बागमती प्रदेश, नेपाल",
+  "tel": "010403156",
+  "email": "info@galchhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D03.L06": {
+  "address": "गाउँ कार्यपालिकाको कार्यालय, फूलखर्क, धादिङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D03.L07": {
+  "address": "धादिङ,बागमती प्नदेश, नेपाल",
+  "email": "info@jwalamukhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D03.L08": {
+  "address": "खनियाबास-०४, दार्खा, धादिङ ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D03.L10": {
+  "address": "सेर्तुङ, धादिङ  बागमती प्रदेश , नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D03.L11": {
+  "address": "वुङचुङ धादिङ, बागमती प्रदेश, नेपाल",
+  "email": "info@siddhalekmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D03.L12": {
+  "address": "महादेवबेशी, धादिङ, बागमति प्रदेश, नेपाल",
+  "tel": "010415108",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D04.L01": {
+  "address": "चरिकोट, दोलखा ।",
+  "email": "info@bhimeshwormun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D04.L02": {
+  "address": "जिरी, दोलखा",
+  "tel": "049414002",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D04.L03": {
+  "address": "बागमती प्रदेश, दोलखा, नेपाल",
+  "email": "info@baiteshwormun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D04.L04": {
+  "address": "विगु-४, लादुक, दोलखा",
+  "email": "info@bigumun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D04.L05": {
+  "address": "सुरी,दोलखा ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D04.L06": {
+  "address": "सुनखानी, दोलखा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D04.L07": {
+  "address": "भेड्पु, दोलखा।",
+  "email": "info@melungmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D04.L08": {
+  "address": "काटाकुटी, दोलखा",
+  "tel": "049430001",
+  "email": "info@shailungmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D04.L09": {
+  "address": "जफे, दोलखा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D05.L01": {
+  "email": "info@kathmandu.gov.np"
+ },
+ "P3.D05.L02": {
+  "address": "हात्तीगौंडा, काठमाडौं",
+  "tel": "014372725",
+  "email": "info@budhanilkanthamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D05.L03": {
+  "address": "बलम्बु, काठमाडौं",
+  "tel": "014315766",
+  "email": "info@chandragirimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D05.L04": {
+  "address": "फर्पिङ, काठमाडौँ",
+  "email": "info@dakshinkalimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D05.L05": {
+  "address": "बेसिगाउँ-८, जोरपाटी",
+  "email": "info@gokarneshwormun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D05.L06": {
+  "address": "डाँछी, काठमाण्डौँ",
+  "email": "info@kageshworimanoharamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D05.L07": {
+  "email": "info@kirtipurmun.gov.np"
+ },
+ "P3.D05.L08": {
+  "address": "हरिसिद्धि ,सीतापाइला,काठमाडौं",
+  "email": "info@nagarjunmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D05.L09": {
+  "address": "शंखरापुर साँखु, काठमाडौँ",
+  "email": "info@shankharapurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D05.L10": {
+  "address": "धर्मस्थली, काठमाडौँ, बागमती प्रदेश, नेपाल",
+  "tel": "015168111",
+  "email": "info@tarakeshwormun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D05.L11": {
+  "address": "मैजुहिटी, काठमाण्डौ",
+  "tel": "014985013",
+  "email": "info@tokhamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L01": {
+  "address": "बनेपा, काभ्रेपलाञ्चोक, बागमती प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L02": {
+  "address": "धुलिखेल,काभ्रेपलान्चोक",
+  "tel": "011490330",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L03": {
+  "address": "नगरकार्यपालिकाको कार्यालय, मण्डनदेउपुर- ७, काभ्रेपलाञ्चोक, बागमती, नेपाल",
+  "tel": "011412114",
+  "email": "info@mandandeupurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L04": {
+  "address": "भकुण्डेबेशी, काग्रेपलाञ्चोक बागमती प्रदेश, नेपाल",
+  "tel": "011408031",
+  "email": "info@namobuddhamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L05": {
+  "address": "पनौती ४, काभ्रे",
+  "tel": "011440136",
+  "email": "info@panautimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L06": {
+  "address": "पाँचखाल-३, काभ्रेपलाञ्चोक",
+  "tel": "011597016",
+  "date": "2026-12-26",
+  "email": "info@panchkhalmun.gov.np",
+  "contact": true
+ },
+ "P3.D06.L07": {
+  "address": "ढुंखर्क , काभ्रेपलाञ्चोक",
+  "tel": "011421002",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L08": {
+  "address": "सल्ले भुम्लु, काभ्रेपलाञ्चोक",
+  "email": "info@bhumlumun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L09": {
+  "address": "ढाँडखर्क भञ्‍ज्याङ्ग, काभ्रेपलाञ्‍चोक",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L10": {
+  "address": "साल्मेचाकल, काभ्रेपलाञ्चोक, बागमती प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L11": {
+  "address": "देविटार, काभ्रेपलाञ्‍चोक बागमति प्रदेश।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L12": {
+  "address": "रोशी-७, अमलटार, काभ्रेपलाञ्चोक, बागमती प्रदेश, नेपाल",
+  "email": "info@roshimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D06.L13": {
+  "address": "काभ्रेपलाञ्चोक, बागमती प्रदेश, नेपाल।",
+  "email": "info@temalmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D07.L02": {
+  "address": "बज्रबाराही, ललितपुर",
+  "tel": "015572592",
+  "email": "info@godawarimunlalitpur.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D07.L03": {
+  "address": "इमाडोल, ललितपुर",
+  "tel": "015203592",
+  "email": "info@mahalaxmimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D07.L04": {
+  "address": "भट्टेडाँडा, ललितपुर, बागमती प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D07.L05": {
+  "address": "चौघरे,ललितपुर",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D08.L01": {
+  "address": "नगर कार्यपालिकाको कार्यालय",
+  "tel": "057520377",
+  "email": "info@hetaudamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D08.L02": {
+  "address": "बागमती प्रदेश,मकवानपुुर, ईन्द्रायणी चौर।",
+  "tel": "057400066",
+  "email": "info@thahamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D08.L04": {
+  "address": "हात्तीसुँडे,मकवानपुर ।",
+  "tel": "057590755",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D08.L05": {
+  "address": "भीमफेदी, मकवानपुर।",
+  "tel": "057410077",
+  "email": "info@bhimphedimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D08.L06": {
+  "address": "बागमती प्रदेश, मकवानपुर, कुलेखानी ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D08.L07": {
+  "address": "मकवानपुर, बागमती प्रदेश, नेपाल",
+  "email": "info@kailashmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D08.L08": {
+  "address": "मक्राञ्‍चुली, मकवानपुर",
+  "email": "info@makawanpurgadhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D08.L09": {
+  "address": "बागमती प्रदेश, रजैया, मकवानपुर",
+  "email": "info@manaharimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D08.L10": {
+  "address": "बागमती प्रदेश, चैनपुर, मकवानपुर",
+  "email": "info@raksirangmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L01": {
+  "address": "बाघखोर, नुवाकोट",
+  "email": "info@belkotgadhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L02": {
+  "address": "विदुर ४, नुवाकोट",
+  "email": "info@bidurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L03": {
+  "address": "समुन्द्रटार, नुवाकोट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L04": {
+  "address": "रानीपौवा, नुवाकोट ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L05": {
+  "address": "काहुले, नुवाकोट",
+  "email": "info@kispangmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L06": {
+  "address": "भलाद्मिडाँडा, नुवाकाेट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L07": {
+  "address": "नुवाकोट, बागमती प्रदेश, नेपाल।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L08": {
+  "address": "लाकुरीभञ्‍ज्याङ, नुवाकोट।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L09": {
+  "address": "शेराबगर, नुवाकोट।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L10": {
+  "address": "चोकदे,  नुवाकोट",
+  "email": "info@suryagadhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L11": {
+  "address": "खरानीटार,नुवाकोट",
+  "email": "info@tadimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D09.L12": {
+  "address": "दाङसिङ, नुवाकोट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D10.L01": {
+  "address": "मन्थली-०१, रामेछाप, बागमती प्रदेश, नेपाल",
+  "tel": "048540111",
+  "email": "info@manthalimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D10.L02": {
+  "address": "रामेछाप बजार, रामेछाप, बागमती प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D10.L03": {
+  "address": "टोकरपुर, रामेछाप,बागमती प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D10.L04": {
+  "address": "रस्नालु रामेछाप,  बागमती प्रदेश, नेपाल",
+  "email": "info@gokulgangamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D10.L05": {
+  "address": "माकादुम, रामेछाप",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D10.L08": {
+  "address": "प्रिति रामेछाप, बागमती प्रदेश, नेपाल ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D11.L01": {
+  "address": "स्याफ्रुबेंसी ,रसुवा",
+  "tel": "010541088",
+  "email": "info@gosaikundamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D11.L02": {
+  "address": "धैवुङ,रसुवा",
+  "email": "info@kalikamunrasuwa.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D11.L03": {
+  "address": "बागमती प्रदेश, सरमथली, रसुवा",
+  "email": "info@naukundamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D11.L04": {
+  "address": "गोल्जुङबेशी, रसुवा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D11.L05": {
+  "address": "लहरेपौवा, रसुवा",
+  "tel": "010592777",
+  "email": "info@uttargayamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D12.L01": {
+  "address": "दुधौली, सिन्धुली",
+  "tel": "047412093",
+  "email": "info@dudhaulimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D12.L02": {
+  "address": "नगर कार्यपालिकाको कार्यालय, सिन्धुली",
+  "tel": "047520240",
+  "email": "info@kamalamaimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D12.L03": {
+  "address": "हायुटार , सिन्धुली",
+  "email": "info@ghyanglekhmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D12.L04": {
+  "address": "ग्वाल्टार, सिन्धुली, बागमती प्रदेश, नेपाल",
+  "email": "info@golanjormun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D12.L05": {
+  "address": "झनझने,सिन्धुली",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D12.L06": {
+  "address": "कपिलाकोट, सिन्धुली",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D12.L07": {
+  "address": "खाङसाङ, सिन्धुली, बागमती प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D12.L08": {
+  "address": "रामटार, सिन्धुली",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D12.L09": {
+  "address": "वागमती प्रदेश, लाम्पनटार, सिन्धुली",
+  "email": "info@tinpatanmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D13.L02": {
+  "address": "चौतारा, सिन्धुपाल्चोक",
+  "tel": "011620313",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D13.L03": {
+  "address": "मेलम्ची, सिन्धुपाल्चोक",
+  "tel": "011401141",
+  "email": "info@melamchimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D13.L04": {
+  "address": "सिन्धुपाल्चोक,  बागमती प्रदेश, नेपाल",
+  "email": "info@balephimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D13.L05": {
+  "address": "फुल्पिङकट्टी, सिन्धुपाल्चोक",
+  "tel": "011480015",
+  "email": "info@bhotekoshimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D13.L06": {
+  "address": "बागमती प्रदेश, सिन्धुपाल्चोक,हेलम्बु।",
+  "email": "info@helambumun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D13.L07": {
+  "address": "नवलपूर,०४ सिन्धुपाल्चोक",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D13.L08": {
+  "address": "बराम्ची, सिन्धुपाल्चोक",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D13.L09": {
+  "address": "अत्तरपुर, सिन्धुपाल्चाेक, बागमती प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D13.L10": {
+  "address": "गाउँकार्यपालिकाको कार्यालय, पाँचपोखरी वडा नं‍ ६, सिन्धुपाल्चोक, बागमती, नेपाल",
+  "email": "info@panchpokharithangpalmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P3.D13.L11": {
+  "contact": true
+ },
+ "P4.D01.L01": {
+  "address": "बागलुङ, गण्डकी प्रदेश",
+  "tel": "068520131",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D01.L02": {
+  "address": "बुर्तिबाङ, बागलुङ,  गण्डकी प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D01.L03": {
+  "address": "गलकोट नगरपालिका-६, बागलुङ",
+  "tel": "068412110",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D01.L04": {
+  "address": "कुश्मिसेरा-१, बागलुङ",
+  "tel": "068421100",
+  "email": "info@jaiminimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D01.L05": {
+  "address": "ग्वालिचौर, बागलुङ , गण्डकी प्रदेश नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D01.L06": {
+  "address": "हुग्दिशिर,सुदला बागलुङ, गण्डकी प्रदेश नेपाल",
+  "email": "info@barengmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D01.L07": {
+  "address": "बिहुँकोट बागलुङ, गण्डकी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D01.L08": {
+  "address": "देबिस्थान, बागलुङ (गण्डकी प्रदेश, नेपाल)",
+  "email": "info@nisikholamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D01.L09": {
+  "address": "बोंगादोभान, बागलुङ",
+  "date": "2026-12-26",
+  "email": "info@tamankholamun.gov.np",
+  "contact": true
+ },
+ "P4.D01.L10": {
+  "address": "अर्गल बागलुङ । (गण्डकी प्रदेश )",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D02.L01": {
+  "address": "गण्डकी प्रदेश, नेपाल",
+  "tel": "064420269",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D02.L02": {
+  "email": "info@palungtarmun.gov.np"
+ },
+ "P4.D02.L03": {
+  "address": "गण्डकी प्रदेश, नेपाल",
+  "tel": "064410044",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D02.L04": {
+  "address": "भच्चेक, गोरखा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D02.L05": {
+  "address": "खान्चोक, गोरखा, गण्डकी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D02.L06": {
+  "address": "सिर्दिबास, गोरखा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D02.L07": {
+  "address": "माछिखोला,गोरखा",
+  "email": "info@dharchemun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D02.L08": {
+  "address": "भुम्लिचोक,गोरखा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D02.L09": {
+  "address": "घैरुङ्ग, गोरखा, गण्डकी प्रदेश, नेपाल",
+  "email": "info@shahidlakhanmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D02.L10": {
+  "address": "चित्रेपोखरी, छोप्राक - ०५, सिरानचोक गाउँपालिका, गोरखा",
+  "email": "info@siranchowkmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D02.L11": {
+  "address": "ताकुकोट, गोरखा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D03.L01": {
+  "address": "नयाँबजार, कास्की, गण्डकी प्रदेश, नेपाल",
+  "email": "info@pokharamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D03.L02": {
+  "address": "माछापोखरी कास्की",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D03.L03": {
+  "address": "लाहाचोक, कास्की, गण्डकी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D03.L05": {
+  "address": "रूपा -०६ फालभञ्ज्याङ, कास्की",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D04.L01": {
+  "address": "बेसीशहर-८, लमजुङ, गण्डकी प्रदेश, नेपाल",
+  "tel": "066520150",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D04.L02": {
+  "email": "info@madhyanepalmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D04.L03": {
+  "address": "तीनपिप्ले, लमजुङ",
+  "tel": "066590800",
+  "email": "info@rainasmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D04.L04": {
+  "address": "सुन्दरबजार, लमजुङ, गण्डकी प्रदेश, नेपाल",
+  "tel": "066402226",
+  "email": "info@sundarbazarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D04.L05": {
+  "address": "नौथर, लमजुङ",
+  "tel": "066590444",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D04.L07": {
+  "address": "मालिङ, लमजुङ, गण्डकी प्रदेश",
+  "email": "info@kwholasotharmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D04.L08": {
+  "address": "भुलभुले, लमजुङ",
+  "tel": "066590404",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D05.L01": {
+  "address": "गण्डकी प्रदेश चामे, मनाङ",
+  "tel": "066440170",
+  "email": "info@chamemun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D05.L02": {
+  "address": "हुम्डे, ४ मनाङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D05.L03": {
+  "address": "च्याँखु, मनाङ, गण्डकी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D05.L04": {
+  "address": "धारापानी,मनाङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D06.L01": {
+  "contact": true
+ },
+ "P4.D06.L02": {
+  "address": "जोमसोम, मुस्ताङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D06.L03": {
+  "address": "चराङ, मुस्ताङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D06.L04": {
+  "address": "लोमन्थाङ, मुस्ताङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D06.L05": {
+  "address": "कोबाङ, मुस्ताङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D07.L01": {
+  "address": "गण्डकी प्रदेश, बेनी न.पा.-७, म्याग्दी",
+  "tel": "069521095",
+  "email": "info@benimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D07.L02": {
+  "address": "पोखरेबगर, म्याग्दी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D07.L03": {
+  "address": "मुना, म्याग्दी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D07.L04": {
+  "address": "दरबाङ्ग, म्याग्दी",
+  "tel": "069420022",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D07.L05": {
+  "address": "बाबियाचौर, म्याग्दी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D07.L06": {
+  "address": "मौवाफाँट, म्याग्दी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D08.L01": {
+  "address": "प्रगतिनगर, नवलपरासी ( बर्दघाट सुस्ता पुर्व)",
+  "email": "info@devchulimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D08.L02": {
+  "address": "गैंडाकोट नगरपालिका -  ०५",
+  "email": "info@gaindakotmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D08.L03": {
+  "address": "कावासोती-०२, नवलपरासी (ब.सु.पू.)",
+  "email": "info@kawasotimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D08.L04": {
+  "address": "चोरमारा, नवलपरासी (ब.सु.पू.), गण्डकी प्रदेश, नेपाल",
+  "tel": "078410124",
+  "email": "info@madhyabindumun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D08.L06": {
+  "address": "दुम्किबास, नवलपरासी( ब.सु.पू.)।",
+  "tel": "078416185",
+  "email": "info@binayitribenimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D08.L07": {
+  "address": "बुलिङटार , नवलपरासी(बर्दघाट सुस्ता पुर्व)",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D08.L08": {
+  "address": "झ्यालबास, नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+  "tel": "078590702",
+  "email": "info@hupsekotmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D09.L01": {
+  "tel": "067420141",
+  "email": "info@kushmamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D09.L02": {
+  "address": "खानीगाउँ, पर्वत, गण्डकी प्रदेश, नेपाल",
+  "tel": "067430102",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D09.L03": {
+  "address": "विहादी-४, वहाकीठाँटी पर्वत।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D09.L04": {
+  "address": "जलजला ०४, लामाखेत, पर्वत, गण्डकी प्रदेश",
+  "tel": "069522002",
+  "email": "info@jaljalamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D09.L05": {
+  "address": "बालाकोट, पर्वत",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D09.L06": {
+  "address": "पातिचौर, पर्वत गण्डकी प्रदेश, नेपाल",
+  "tel": "067410164",
+  "email": "info@modimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D09.L07": {
+  "address": "हुवास,पर्वत",
+  "email": "info@paiyunmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D10.L01": {
+  "address": "बयरघारी, स्याङ्जा",
+  "tel": "063400106",
+  "email": "info@bheerkotmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D10.L02": {
+  "address": "चापाकोट-९, स्याङ्जा",
+  "tel": "063411080",
+  "email": "info@chapakotmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D10.L03": {
+  "address": "गल्याङ, स्याङ्जा, गण्डकी प्रदेश, नेपाल।",
+  "tel": "063460144",
+  "email": "info@galyangmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D10.L04": {
+  "address": "प्रगतिनगर, स्याङ्जा",
+  "email": "info@putalibazarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D10.L06": {
+  "contact": true
+ },
+ "P4.D10.L07": {
+  "address": "अर्जुनचौपारी, स्याङ्जा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D10.L08": {
+  "address": "बिरुवा, स्याङ्गजा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D10.L09": {
+  "address": "हरिनास - ४, चित्रेभञ्ज्याङ्ग, स्याङ्जा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D10.L11": {
+  "address": "फेदीखोला, स्याङ्जा",
+  "email": "info@phedikholamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D11.L01": {
+  "address": "भानु २ फुस्रेटार, तनहुँ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D11.L02": {
+  "address": "भिमाद-६ , तनहुँ, गण्डकी प्रदेश, नेपाल",
+  "tel": "065572436",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D11.L03": {
+  "address": "दमौली, तनहुँ, गण्डकी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D11.L04": {
+  "address": "दुलेगौँडा, तनहुँ",
+  "tel": "065414305",
+  "email": "info@shuklagandakimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D11.L05": {
+  "contact": true
+ },
+ "P4.D11.L06": {
+  "address": "बन्दीपुर तनहुँ, गण्डकि प्रदेश,नेपाल",
+  "tel": "065520123",
+  "email": "info@bandipurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D11.L07": {
+  "address": "देवघाट-५, तनहूँ ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D11.L08": {
+  "address": "घिरिङ ३ पाेखरीछाप , तनहुँ, गण्डकी प्रदेश ,नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D11.L09": {
+  "address": "तनहुँ, गण्डकी प्रदेश नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P4.D11.L10": {
+  "address": "पोखरीभञ्ज्याङ, तनहुँ, गण्डकी प्रदेश, नेपाल",
+  "email": "info@rishingmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D01.L01": {
+  "address": "नुवाकोट अर्घाखाँची",
+  "date": "2026-12-26",
+  "email": "admin@bhumikasthanmun.gov.np",
+  "contact": true
+ },
+ "P5.D01.L02": {
+  "address": "सन्धिखर्क १, अर्घाखाची",
+  "tel": "077420112",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D01.L03": {
+  "address": "ठाडा अर्घाखाँची, लुम्बिनी प्रदेश, नेपाल ।",
+  "email": "info@shitagangamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D01.L04": {
+  "address": "छत्रदेव-५,अर्घाखाँची,लुम्बिनी प्रदेश ,  नेपाल",
+  "tel": "077690573",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D01.L05": {
+  "contact": true
+ },
+ "P5.D01.L06": {
+  "address": "दुर्गाफाँट अर्घाखाँची",
+  "email": "info@paninimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D02.L01": {
+  "address": "लुम्बिनी प्रदेश, नेपालगञ्‍ज बाँके",
+  "email": "info@nepalgunjmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D02.L02": {
+  "address": "कोहलपुर, बाँके | लुम्बिनी प्रदेश, नेपाल",
+  "email": "info@kohalpurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D02.L03": {
+  "address": "रामपुर, बाँके, लुम्बिनी प्रदेश, नेपाल",
+  "email": "info@baijanathmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D02.L04": {
+  "address": "बनकट्टी, बाँके",
+  "email": "info@duduwamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D02.L05": {
+  "address": "मानपुर,बाँके,लुम्बिनी प्रदेश,नेपाल",
+  "email": "info@janakimunbanke.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D02.L06": {
+  "address": "बागमतीनगर,बाँके,लुम्बिनी प्रदेश,नेपाल",
+  "email": "info@khajuramun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D02.L07": {
+  "address": "नरैनापुर, बाँके, लुम्बिनी प्रदेश, नेपाल",
+  "email": "info@narainapurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D02.L08": {
+  "address": "लुम्बिनी प्रदेश , अगैया  बाँके",
+  "email": "info@raptisonarimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D03.L01": {
+  "address": "लुम्बिनी, प्रदेश, जयनगर,बर्दिया ।",
+  "tel": "084404100",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D03.L02": {
+  "address": "बाँसगढी नगरपालिका -५ बर्दिया",
+  "email": "info@bansgadhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D03.L03": {
+  "address": "गुलरिया, बर्दिया, लुम्बिनी प्रदेश",
+  "tel": "084420490",
+  "email": "info@gulariyamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D03.L04": {
+  "address": "बर्दिया, लुम्बिनी प्रदेश, नेपाल",
+  "tel": "084440111",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D03.L05": {
+  "email": "info@rajapurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D03.L06": {
+  "address": "सैनवार, बर्दिया, लुम्बिनी प्रदेश",
+  "email": "info@thakurbabamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D03.L07": {
+  "address": "मैनापाेखर बर्दिया, लुम्बिनी प्रदेश नेपाल",
+  "email": "info@badhaiyatalmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D03.L08": {
+  "address": "लुम्बिनी प्रदेश, पशुपतिनगर बर्दिया",
+  "email": "info@geruwamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D04.L01": {
+  "address": "घोराही, दाङ, लुम्बिनी प्रदेश, नेपाल",
+  "tel": "082560700",
+  "email": "info@ghorahimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D04.L02": {
+  "address": "तुलसीपुर,दाङ",
+  "tel": "082522283",
+  "email": "info@tulsipurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D04.L03": {
+  "address": "लमही, दाङ्ग",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D04.L04": {
+  "address": "लुम्बिनी प्रदेश हापुरे, दाङ",
+  "tel": "082403067",
+  "email": "info@babaimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D04.L05": {
+  "address": "कमिरेचौर, दाङ्ग, लुम्बिनी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D04.L06": {
+  "address": "हेकुली, दाङ, लुम्बिनी प्रदेश, नेपाल",
+  "email": "info@dangisharanmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D04.L07": {
+  "address": "गढवा,देउखुरी,दाङ",
+  "email": "info@gadhawamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D04.L09": {
+  "address": "मसुरिया, देउखुरी दाङ, लुम्बिनी प्रदेश",
+  "tel": "082413077",
+  "email": "info@raptimundang.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D04.L10": {
+  "address": "लुम्बिनी प्रदेश, जुम्लेकुला, दाङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D05.L01": {
+  "address": "खाबाङ बगर रुकुम (पूर्वी भाग) लुम्बिनी प्रदेश नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D05.L02": {
+  "address": "पुथा उत्तरगङ्गा गाउँपालिका-१०, रुकुम (पूर्वी भाग)",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D05.L03": {
+  "address": "रुकुमकोट, रुकुम (पूर्वी भाग )",
+  "tel": "088413064",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D06.L01": {
+  "address": "मुसिकोट -०७,वामीटक्सार ,गुल्मी, लुम्बिनी प्रदेश, नेपाल",
+  "tel": "079412145",
+  "email": "info@musikotmungulmi.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D06.L02": {
+  "address": "तम्घास, गुल्मी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D06.L03": {
+  "address": "शान्तिपुर गुल्मी , लुम्बिनी प्रदेश , नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D06.L04": {
+  "address": "चोयगा, गुल्मी,लुम्बिनी प्रदेश",
+  "email": "info@chhatrakotmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D06.L05": {
+  "address": "बर्वोट,गुल्मी , लुम्बिनी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D06.L06": {
+  "address": "गौँडाकोट,गुल्मी,लुम्बिनी प्रदेश",
+  "email": "info@gulmidarbarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D06.L08": {
+  "address": "पूर्तिघाट ,गुल्मी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D06.L09": {
+  "address": "पुर्कोटदह, गुल्मी, लुम्बिनी प्रदेश नेपाल ।",
+  "email": "info@madanemun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D06.L12": {
+  "address": "जोहाङ्ग, गुल्मी, लुम्बिनि प्रदेश, नेपाल।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D07.L01": {
+  "address": "बाणगङ्गा-४, कपिलवस्तु, लुम्बिनी प्रदेश, नेपाल",
+  "tel": "076550383",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D07.L02": {
+  "address": "हनुमानचोक, बुड्ढी, कपिलवस्तु ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D07.L03": {
+  "address": "लुम्बिनी प्रदेश, तौलिहवा कपिलवस्तु",
+  "tel": "076560201",
+  "email": "info@kapilvastumun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D07.L04": {
+  "address": "लुम्बिनी प्रदेश, नेपाल",
+  "tel": "076520147",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D07.L05": {
+  "address": "महाराजगंज, कपिलवस्तु",
+  "tel": "076400035",
+  "email": "info@maharajgunjmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D07.L07": {
+  "address": "Khuruhuriya, Kapilvastu , Lumbini Province, Nepal",
+  "email": "info@bijaynagarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D07.L08": {
+  "address": "लुम्बिनी प्रदेश, पकडी, कपिलवस्तु",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D07.L10": {
+  "address": "यसोधरा-५, बैदौली, कपिलवस्तु",
+  "email": "info@yasodharamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D08.L01": {
+  "address": "रामपुर, पाल्पा",
+  "tel": "075400457",
+  "email": "info@rampurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D08.L02": {
+  "address": "तानसेन,पाल्पा",
+  "tel": "075520909",
+  "email": "info@tansenmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D08.L03": {
+  "address": "चिर्तुङ्गधारा, पाल्पा, लुम्बिनी प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D08.L04": {
+  "address": "झडेवा-४, पाल्पा",
+  "email": "info@mathagadhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D08.L05": {
+  "address": "मित्याल, पाल्पा",
+  "email": "info@nisdimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D08.L06": {
+  "address": "पूर्वखोला-३, पाल्पा",
+  "email": "info@purbakholamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D08.L07": {
+  "address": "पाल्पा",
+  "email": "info@rainadevichhaharamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D08.L08": {
+  "address": "पिपलडाँडा,पाल्पा",
+  "email": "info@rambhamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D08.L09": {
+  "address": "खस्यौली, पाल्पा",
+  "email": "info@ribdikotmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D08.L10": {
+  "address": "दोभान, पाल्पा लुम्बिनी प्रदेश",
+  "tel": "075413063",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D09.L01": {
+  "address": "बर्दघाट, नवलपरासी (बर्दघाट-सुस्ता पश्चिम), लुम्बिनी प्रदेश",
+  "tel": "078580407",
+  "email": "info@bardaghatmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D09.L02": {
+  "address": "नवलपरासी (ब.सु.प.), लुम्बिनि प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D09.L03": {
+  "address": "सुनवल-०१ , नवलपरासी (ब.सु.प.), लुम्बिनी प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D09.L04": {
+  "address": "कुश्मा, नवलपरासी ब.सु.प., लुम्विनी प्रदेश",
+  "email": "info@palhinandanmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D09.L05": {
+  "address": "प्रतापपुर ९, बेलाटारी, नवलपरासी (बर्दघाट सुस्ता पश्चिम), लुम्बिनि प्रदेश, नेपाल",
+  "tel": "078419095",
+  "date": "2026-12-26",
+  "email": "info@pratappurmun.gov.np",
+  "contact": true
+ },
+ "P5.D09.L06": {
+  "address": "सरावल ३, नवलपरासी (बर्दघाट सुस्ता पश्चिम), लुम्बिनि प्रदेश, नेपाल",
+  "email": "info@sarawalmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D09.L07": {
+  "address": "कुडिया नवलपरासी(ब.सु.प.)",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D10.L01": {
+  "address": "विजुवार, प्युठान",
+  "tel": "086460291",
+  "email": "info@pyuthanmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D10.L02": {
+  "address": "भिंग्री, प्यूठान",
+  "tel": "086590011",
+  "date": "2026-12-26",
+  "email": "info@swargadwarimun.gov.np",
+  "contact": true
+ },
+ "P5.D10.L03": {
+  "address": "बरौँला प्युठान",
+  "email": "info@airawatimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D10.L04": {
+  "address": "पुजा, प्युठान, लुम्बिनी प्रदेश, नेपाल",
+  "email": "info@gaumukhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D10.L05": {
+  "address": "भ्यागुते, प्यूठान",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D10.L06": {
+  "address": "खलंगा, प्यूठान",
+  "tel": "086420180",
+  "email": "info@mallaranimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D10.L07": {
+  "address": "जस्पुर, प्यूठान",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D10.L08": {
+  "address": "बहाने,प्यूठान लुम्बिनी प्रदेश",
+  "email": "info@naubahinimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D10.L09": {
+  "address": "बड्डाँडा, प्यूठान",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D11.L01": {
+  "contact": true
+ },
+ "P5.D11.L03": {
+  "address": "लुम्बिनी प्रदेश , वडाचौर रोल्पा",
+  "email": "info@lungrimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D11.L05": {
+  "address": "परिवर्तन ५ पुतलाचौर रोल्पा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D11.L06": {
+  "contact": true
+ },
+ "P5.D11.L07": {
+  "address": "लुम्बिनी प्रदेश पोबाङ रोल्पा",
+  "email": "info@sunchhaharimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D11.L08": {
+  "address": "सुलिचौर, रोल्पा",
+  "tel": "086401152",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D11.L09": {
+  "address": "झकिबाङ, रोल्पा",
+  "email": "info@thabangmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L01": {
+  "address": "बुटवल, रुपन्देही, लुम्बिनी प्रदेश, नेपाल",
+  "email": "info@butwalmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L02": {
+  "address": "केरवनी, रुपन्देही, लुम्बिनी प्रदेश, नेपाल",
+  "tel": "071577403",
+  "email": "info@devdahamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L03": {
+  "address": "लुम्बिनी प्रदेश , लुम्बिनी रुपन्देही, नेपाल",
+  "tel": "071580305",
+  "email": "info@lumbinisanskritikmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L04": {
+  "address": "बुद्धनगर, रूपन्देही, लुम्बिनी प्रदेश, नेपाल",
+  "tel": "071440553",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L05": {
+  "address": "सिद्धार्थनगर, रुपन्देही, लुम्विनी प्रदेश, नेपाल",
+  "tel": "071570292",
+  "email": "info@siddharthanagarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L06": {
+  "address": "तिलोत्तमा ०६ - रूपन्देही",
+  "tel": "071562979",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L07": {
+  "address": "विष्णुपुरा, रुपन्देही ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L08": {
+  "address": "कञ्‍चन-२, बेउरी, रुपन्देही, लुम्बिनी प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L09": {
+  "address": "\" स्वास्थ्य,शिक्षा, कृषि र पूर्वाधार:समृद्ध कोटहीमाईको मूल आधार \"",
+  "tel": "071401024",
+  "email": "info@kotahimaimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L10": {
+  "address": "मर्चवारीमाई ४ खैरा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L12": {
+  "address": "हाटि-फर्साटिकर, रुपन्देहि",
+  "tel": "071588683",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L13": {
+  "address": "धकधई, रुपन्देही लुम्बिनी प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L14": {
+  "address": "फरेना, रुपन्देही, लुम्बिनी प्रदेश, नेपाल।",
+  "email": "info@sammarimaimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P5.D12.L15": {
+  "address": "सियारी -३ हर्नैया, रुपन्देही",
+  "date": "2026-12-26",
+  "email": "ito@siyarimun.gov.np",
+  "contact": true
+ },
+ "P5.D12.L16": {
+  "address": "मानपकडी, रुपन्देही,लुम्बिनी प्रदेश",
+  "tel": "071423040",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D01.L01": {
+  "address": "राकमकर्णाली दैलेख कर्णाली प्रदेश, नेपाल",
+  "tel": "089421000",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D01.L02": {
+  "address": "जम्बुकाँध ६ ,दैलेख,कर्णाली प्रदेश,नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D01.L03": {
+  "address": "दैलेख कर्णाली प्रदेश नेपाल",
+  "tel": "089411041",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D01.L04": {
+  "tel": "089410135",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D01.L05": {
+  "address": "पगनाथ, दैलेख,कर्णाली प्रदेश, नेपाल ।",
+  "date": "2026-12-26",
+  "email": "info@bhagawatimaimun.gov.np",
+  "contact": true
+ },
+ "P6.D01.L06": {
+  "address": "भैरीकालिकाथुम, दैलेख, कर्णाली प्रदेश, नेपाल ।",
+  "email": "info@bhairabimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D01.L07": {
+  "address": "डाँडापराजुल, दैलेख",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D01.L08": {
+  "address": "गुराँस ५, रानीमत्ता, दैलैख  कर्णाली प्रदेश नेपाल।",
+  "tel": "089590501",
+  "email": "info@guransmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D01.L09": {
+  "address": "गैडाबाज, दैलेख",
+  "email": "info@mahabumun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D01.L10": {
+  "address": "नौमूले, दैलेख",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D01.L11": {
+  "address": "कर्णाली प्रदेश, लकान्द्र  दैलेख।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D02.L01": {
+  "address": "जुफाल, डोल्पा",
+  "tel": "087551014",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D02.L02": {
+  "address": "त्रिपुराकोट,बगर,डोल्पा",
+  "email": "info@tripurasundarimundolpa.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D02.L03": {
+  "address": "कागकोट, डोल्पा, कर्णाली प्रदेश, नेपाल।",
+  "tel": "087550063",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D02.L04": {
+  "address": "गाउँ कार्यापालिकाको कार्यालय धो, डोल्पा, कर्णाली प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D02.L05": {
+  "address": "माझगाउँ, डोल्पा",
+  "email": "info@jagdullamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D02.L06": {
+  "address": "शहरतारा वगर-०२ काइके,   डोल्पा कर्णाली प्रदेश, नेपाल।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D02.L07": {
+  "address": "नर्कु, डोल्पा",
+  "email": "info@mudkechulamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D02.L08": {
+  "address": "साल्दाङ, डोल्पा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D03.L01": {
+  "address": "श्रीनगर, हुम्ला",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D03.L02": {
+  "address": "पिप्लाङ्ग, हु्म्ला",
+  "email": "info@chankhelimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D03.L03": {
+  "address": "यांचुबजार खार्पुनाथ, हुम्ला",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D03.L04": {
+  "address": "याल्वाङ्ग, हुम्ला",
+  "email": "info@namkhamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D03.L06": {
+  "address": "सिमकोट, हुम्ला",
+  "email": "info@simkotmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D03.L07": {
+  "address": "चाखुरे हुम्ला, कर्णाली प्रदेश , नेपाल",
+  "email": "info@tajakotmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D04.L01": {
+  "address": "खलंगा, जाजरकोट",
+  "email": "info@bherimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D04.L02": {
+  "address": "चंखिला, जाजरकोट, कर्णाली प्रदेश, नेपाल",
+  "email": "info@chhedagadmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D04.L04": {
+  "address": "लिम्सा, जाजरकोट, कर्णाली प्रदेश, नेपाल",
+  "email": "info@barekotmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D04.L05": {
+  "address": "मजकोट,जाजरकोट,कर्णाली प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D04.L06": {
+  "address": "थर्पु ,भार्मा, जाजरकोट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D04.L07": {
+  "address": "सिमा, जाजरकोट, कर्णाली प्रदेश, नेपाल",
+  "tel": "089594600",
+  "email": "info@shibalayamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D05.L01": {
+  "address": "चन्दननाथ - ४, जुम्ला",
+  "tel": "087520011",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D05.L02": {
+  "address": "धलमुडी, जुम्ला",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D05.L03": {
+  "address": "कालिकाखेतु, जुम्ला",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D05.L04": {
+  "address": "विराट, सिँजा जुम्ला",
+  "email": "info@kankasundarimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D05.L05": {
+  "address": "डिल्लीचौर,जुम्ला",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D05.L06": {
+  "address": "नराकोट, जु्म्ला",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D05.L08": {
+  "address": "डुण्डेली, जुम्ला ।",
+  "email": "info@tilamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D06.L01": {
+  "address": "मान्म,कालीकाेट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D06.L02": {
+  "address": "आर.सि.पि. कालीकोट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D06.L04": {
+  "address": "गैराखाडा, कालीकोट,  कर्णाली प्रदेश,नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D06.L06": {
+  "address": "पडेक्षा, कालिकोट",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D06.L07": {
+  "address": "रानीबिसौंना, कालिकोट, कर्णाली प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D06.L08": {
+  "address": "मेहलमुडी, कालीकोट, कर्णाली प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D07.L01": {
+  "address": "गमगढी, मुगु कर्णाली प्रदेश नेपाल ।",
+  "email": "info@chhayanathraramun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D07.L02": {
+  "address": "रामतडी, मुगु, कर्णाली प्रदेश, नेपाल",
+  "email": "info@khatyadmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D07.L03": {
+  "address": "पुलु, मुगु",
+  "email": "info@mugumkarmarongmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D08.L01": {
+  "address": "बागचौर २- सल्यान",
+  "tel": "088412035",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D08.L02": {
+  "address": "देवस्थल, सल्यान",
+  "email": "info@bangadkupindemun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D08.L03": {
+  "address": "खलंगा, सल्यान ।",
+  "tel": "088520338",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D08.L04": {
+  "address": "भोटेचौर सल्यान ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D08.L05": {
+  "address": "फारुलाचौर - ३ , सल्यान",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D08.L06": {
+  "address": "रामपुर,सल्यान",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D08.L07": {
+  "address": "कपुरकोट, सल्यान",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D08.L09": {
+  "address": "ढोरचौर सल्यान",
+  "email": "info@siddhakumakhmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D08.L10": {
+  "address": "लुहाम, सल्यान",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D09.L01": {
+  "address": "छिन्चु, सुर्खेत, कर्णाली प्रदेश, नेपाल",
+  "email": "info@bherigangamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D09.L02": {
+  "address": "वीरेन्द्रनगर सुर्खेत, कर्णाली प्रदेश, नेपाल",
+  "tel": "083520128",
+  "email": "info@birendranagarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D09.L03": {
+  "address": "शुभाघाट, सुर्खेत, कर्णाली प्रदेश, नेपाल",
+  "email": "info@gurbhakotmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D09.L04": {
+  "address": "कल्याण,सुर्खेत",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D09.L05": {
+  "address": "बाबियाचौर,सुर्खेत,   कर्णाली प्रदेश नेपाल",
+  "tel": "083416067",
+  "email": "info@panchapurimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D09.L06": {
+  "address": "बड्डिचौर सुर्खेत ।",
+  "email": "info@barahatalmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D09.L07": {
+  "address": "गुटु,सुर्खेत ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D09.L08": {
+  "address": "सुर्खेत",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D09.L09": {
+  "address": "राकम, सुर्खेत",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D10.L01": {
+  "address": "आठविसकोट, रुकुम (पश्चिम भाग)",
+  "tel": "088594005",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D10.L02": {
+  "address": "चौरजहारी-२ रुकुम (पश्चिम भाग)",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D10.L03": {
+  "address": "मुसिकोट रुकुम पश्चिम ,कर्णाली प्रदेश नेपाल",
+  "tel": "088530261",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D10.L04": {
+  "address": "रुकुम(पश्चिम)",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P6.D10.L05": {
+  "address": "सिम्ली, रुकुम पश्चिम भाग",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D01.L01": {
+  "address": "नगर कार्यपालिकाको कार्यालय, कमलबजार , अछाम, सुदूरपश्चिम प्रदेश, नेपाल",
+  "email": "info@kamalbazarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D01.L02": {
+  "tel": "097620138",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P7.D01.L03": {
+  "address": "नगर कार्यपालिकाको कार्यालय, विनायक, अछाम, सुदूरपश्चिम प्रदेश, नेपाल",
+  "tel": "097500003",
+  "email": "info@panchadewalbinayakmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D01.L04": {
+  "address": "साँफेबगर, अछाम, सुदूरपश्चिम प्रदेश",
+  "tel": "097625137",
+  "email": "info@sanfebagarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D01.L05": {
+  "address": "जयगढ, अछाम",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D01.L06": {
+  "address": "चौरपाटी, अछाम, सुदूरपश्चिम प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D01.L07": {
+  "address": "ढकारी  १ अछाम",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D01.L08": {
+  "address": "विन्धेवासिनी ,मेल्लेख अछाम,सुदूरपश्चिम प्रदेश",
+  "email": "info@mellekhmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D01.L09": {
+  "address": "सुदूरपश्‍चिम प्रदेश - शान्तडा, अछाम",
+  "email": "info@ramaroshanmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D01.L10": {
+  "address": "तुर्माखाँद, अछाम, सुदूरपश्चिम प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D02.L02": {
+  "address": "मेलौली- ०१, बैतडी, सुदूरपश्‍चिम प्रदेश",
+  "email": "info@melaulimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D02.L03": {
+  "address": "पाटन, बैतडी सुदूरपश्‍चिम प्रदेश, नेपाल",
+  "tel": "095400057",
+  "email": "info@patanmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D02.L07": {
+  "address": "आमचौरा बैतडी ।",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P7.D02.L08": {
+  "address": "शिवनाथ बैतडी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D02.L10": {
+  "address": "रौलेश्वर,बैतडी",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P7.D03.L02": {
+  "address": "चैनपुर,बझाङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D03.L03": {
+  "address": "देउलेख बझाङ",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D03.L05": {
+  "address": "चौधारी, बझाङ सुदूरपश्चिम प्रदेश, नेपाल ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D03.L06": {
+  "address": "देउरा बझाङ",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P7.D03.L07": {
+  "address": "पसलबगर, बझाङ्ग",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D03.L08": {
+  "address": "भातेखोला,बझाङ, सुदूरपश्चिम प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D03.L10": {
+  "address": "सूदुरपश्चिम प्रदेश  -   दौलीचौर, बझाङ्ग ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D03.L12": {
+  "address": "खोली बझाङ",
+  "email": "info@thalaramun.gov.np",
+  "date": "2027-01-02",
+  "contact": true
+ },
+ "P7.D04.L01": {
+  "address": "सुदूरपश्‍चिम प्रदेश ,मार्तडी, बाजुरा",
+  "email": "info@badimalikamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D04.L02": {
+  "address": "सुदुरपश्चिम प्रदेश, कुल्देवमाण्डौं, बाजुरा ।",
+  "tel": "097594144",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D04.L03": {
+  "address": "कोल्टी, बाजुरा",
+  "email": "info@budhinandamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D04.L04": {
+  "address": "सुदूरपश्चिम प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D04.L05": {
+  "address": "घट्मुना, बाजुरा, सुदूरपश्चिम प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D04.L06": {
+  "address": "धुलाचौर, बाजुरा",
+  "email": "info@himalimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D04.L07": {
+  "address": "जुड्डी, बाजुरा, सुदूरपश्चिम प्रदेश",
+  "date": "2026-12-26",
+  "email": "info@jagganathmun.gov.np",
+  "contact": true
+ },
+ "P7.D04.L08": {
+  "address": "सुदुरपश्चिम प्रदेश, बाजुरा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D04.L09": {
+  "address": "सुईजिउला वाई, बाजुरा, सुदूरपश्चिम प्रदेश",
+  "email": "info@swamikartikmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D05.L01": {
+  "address": "तुफानडाँडा, डडेल्धुरा सुदूरपश्‍चिम प्रदेश, नेपाल",
+  "email": "info@amargadhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D05.L02": {
+  "address": "लालढुङ्गा, जोगबुडा, डडेल्धुरा सुदूरपश्‍चिम प्रदेश, नेपाल",
+  "email": "info@parshurammun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D05.L03": {
+  "address": "भिमदत्तपूर, ५ आलिताल डडेल्धुरा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D05.L04": {
+  "address": "सुदूरपश्चिम प्रदेश, नेपाल",
+  "email": "info@ajayamerumun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D05.L05": {
+  "address": "बगरकोट ,डडेल्धुरा",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D05.L06": {
+  "address": "सुदुरपश्चिम प्रदेश, नेपाल",
+  "email": "info@ganyapadhuramun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D05.L07": {
+  "contact": true
+ },
+ "P7.D06.L02": {
+  "address": "गाेकुलेश्र्वर , दार्चुला",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D06.L03": {
+  "address": "सुदुरपश्चिम प्रदेश, नेपाल सरकार",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D06.L04": {
+  "address": "हिकिला, दार्चुला",
+  "email": "info@duhunmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D06.L05": {
+  "address": "रातामाटा, दार्चुला,सुदूरपश्‍चिम प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D06.L06": {
+  "address": "शंकरपुर, दार्चुला, सुदूरपश्चिम, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D06.L07": {
+  "address": "लटिनाथ, दार्चुला",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D06.L08": {
+  "address": "होपरीगाड , दार्चुला",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D07.L02": {
+  "address": "तल्कोट,डोटी",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D07.L03": {
+  "address": "मौवानगरदह डोटी, सुदूरपश्चिम प्रदेश",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D07.L04": {
+  "address": "खड्यौली, डोटी",
+  "email": "info@badikedarmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D07.L05": {
+  "address": "सुदूरपश्चचिम  प्रदेश, चवराचौतारा, डोटी ।",
+  "email": "info@bogatanmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D07.L06": {
+  "address": "डोटी, सुदूरपश्चिम प्रदेश, नेपाल",
+  "email": "info@jorayalmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D07.L07": {
+  "address": "वायल, डोटी",
+  "email": "info@kisinghmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D07.L08": {
+  "address": "पू्र्वीचौकी गाउँपालिका,डोटी",
+  "email": "info@purbichaukimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D08.L01": {
+  "address": "धनगढी, कैलाली, सुदूरपश्चिम प्रदेश",
+  "tel": "091590690",
+  "email": "info@dhangadhimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D08.L02": {
+  "address": "भजनी, कैलाली सुदूरपश्चिम प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D08.L03": {
+  "address": "चौमाला, कैलाली, सुदूरपश्चिम प्रदेश, नेपाल ।",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D08.L04": {
+  "email": "info@ghodaghodimun.gov.np"
+ },
+ "P7.D08.L06": {
+  "address": "सुदूरपश्‍चिम प्रदेश - भल्का, कैलाली",
+  "tel": "091419015",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D08.L07": {
+  "address": "टीकापुर,कैलाली जिल्ला ,सुदुरपश्चिम प्रदेश नेपाल",
+  "tel": "091560816",
+  "email": "info@tikapurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D08.L08": {
+  "address": "मुडा, कैलाली सुदूरपश्‍चिम प्रदेश, नेपाल",
+  "email": "info@bardgoriyamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D08.L09": {
+  "address": "सुदूरपश्चिम प्रदेश - घरखेडा, कैलाली",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D08.L11": {
+  "address": "जोशीपुर, कैलाली, सुदुरपश्‍चिम प्रदेश, नेपाल",
+  "tel": "091401101",
+  "email": "info@joshipurmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D08.L12": {
+  "address": "कैलारी-१, हसुलिया, कैलाली",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D08.L13": {
+  "address": "खिमडी ,कैलाली",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D09.L02": {
+  "address": "बेलौरी, कञ्चनपुर, सुदूरपश्चिम प्रदेश, नेपाल",
+  "tel": "099580292",
+  "email": "info@belaurimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D09.L03": {
+  "email": "info@bheemdattamun.gov.np"
+ },
+ "P7.D09.L04": {
+  "address": "गुलरिया, कंचनपुर, सुदुरपश्चि प्रदेश, नेपाल",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D09.L05": {
+  "address": "दोधारा चाँदनी नगरपालिका, कंचनपुर सुदूरपश्चिम प्रदेश नेपाल",
+  "tel": "099400184",
+  "date": "2026-12-26",
+  "email": "info@dodharachandanimun.gov.np",
+  "contact": true
+ },
+ "P7.D09.L06": {
+  "address": "पुनर्वास, कञ्चनपुर, सुदूरपश्चिम प्रदेश",
+  "tel": "099420055",
+  "email": "info@punarbasmun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D09.L07": {
+  "address": "झलारी, कंचनपुर, सुदूरपश्चिम प्रदेश, नेपाल",
+  "tel": "099540010",
+  "email": "info@shuklaphantamun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D09.L08": {
+  "address": "बेलडाँडी ,कञ्चनपुर , सुदूरपश्चिम प्रदेश , नेपाल",
+  "email": "info@beldandimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ },
+ "P7.D09.L09": {
+  "address": "सुदूरपश्चिम प्रदेश - शंकरपुर, कञ्चनपुर",
+  "email": "info@laljhadimun.gov.np",
+  "date": "2026-12-26",
+  "contact": true
+ }
+}
