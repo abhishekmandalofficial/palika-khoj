@@ -63,7 +63,7 @@ def parse(body, base):
         title = ' '.join(link.get_text(' ', strip=True).split()).strip(' •')
         if len(title) > 400:
             continue
-        date = re.search(r'([०-९]+ [\u0900-\u097f]+,? २०[०-९]{2})', title)
+        date = re.search(r'(?<![०-९])([०-९]{1,2} (?:बैशाख|वैशाख|जेठ|असार|साउन|श्रावण|भदौ|भाद्र|असोज|आश्विन|कात्तिक|कार्तिक|मंसिर|पुष|पुस|पौष|माघ|फागुन|चैत|चैत्र),? २०[०-९]{2})', title)
         if date:
             title = title[:date.start()].strip(' •')
         if len(title) < 6 or (path in items and not date):

@@ -1,7 +1,7 @@
 import {report} from './spending.js'
 const $=s=>document.querySelector(s),app=$('#app')
-const [geo,maps,icons,news,wards,photos,locals,{places,parties,totals},market]=await Promise.all(['geo','maps','icons','news','wards','photos','locals','profiles','market'].map(async name=>{
- const r=await fetch(name+(name=='photos'?'.txt':'.json')+'?v=3')
+const [geo,maps,icons,news,wards,photos,locals,market]=await Promise.all(['geo','maps','icons','news','wards','photos','locals','market'].map(async name=>{
+ const r=await fetch(name+(name=='photos'?'.txt':'.json')+'?v=4')
  return name=='photos'?(await r.text()).trim().split('\n'):r.json()
 })).catch(()=>{app.textContent='पाना लोड हुन सकेन। कृपया फेरि खोल्नुहोस्।';throw Error('Data unavailable')})
 Object.assign(maps,locals)
@@ -22,46 +22,65 @@ const title=(h,url,more)=>`<div class="sectiontop"><h2>${h}</h2>${url?go(url,mor
 const allTitle=()=>t('सबै हेर्नुहोस्','View all')
 const selected=a=>a?'selected':''
 const navs=()=>[['home',t('गृहपृष्ठ','Home')],['list',t('पालिका सूची','Directory')],['budget',t('बजेट र खर्च','Budget')],['news',t('सूचना','Notices')],['compare',t('तुलना','Compare')],['market',t('कृषि','Farming')]]
-const header=k=>`<div class="back ${k=='home'?'home':''}">${k=='home'?'<div class="land"></div>':''}</div>
-<header><div class="wrap">
+const themeKey='palika-theme'
+const colorPref=matchMedia('(prefers-color-scheme: dark)')
+function setMode(mode){
+ document.documentElement.dataset.theme=mode
+ const dark=mode==='dark'
+ document.querySelector('meta[name="theme-color"]').content=dark?'#091325':'#ffffff'
+ if(!$('#mode'))return
+ const label=dark?t('उज्यालो मोड','Light mode'):t('अँध्यारो मोड','Dark mode')
+ $('#mode').setAttribute('aria-label',label)
+ $('#mode').title=label
+ $('#mode').innerHTML=icon(dark?'sun':'moon')
+}
+colorPref.onchange=()=>{if(!localStorage.getItem(themeKey))setMode(colorPref.matches?'dark':'light')}
+const header=k=>`<header><div class="wrap">
 <a href="#home" class="brand"><img src="mark.svg" alt=""><div>${t('पालिका','Palika')} <span>${t('खोज','Khoj')}</span></div></a>
-<nav class="nav">${navs().map(([id,label])=>go(id,label,k==id?'active':'','')).join('')}</nav>
-<div class="actions"><button id="lang" class="control" aria-label="Switch language">${icon('globe')}${t('EN','ने')}</button>
+<nav class="nav" id="primaryNav">${navs().map(([id,label])=>go(id,label,(k==='local'?'list':k)===id?'active':'','')).join('')}</nav>
+<div class="actions"><button id="lang" class="control" title="${t('English','नेपाली')}" aria-label="Switch language">${icon('globe')}${t('EN','ने')}</button>
+<button id="mode" class="control" aria-label="Theme"></button>
 <a class="pill" href="#saved" aria-label="${t('मेरो पालिका','Saved')}">${icon('bookmark')}<span>${t('मेरो पालिका','Saved')}</span></a>
-<button id="menu" class="control" aria-label="Menu" aria-expanded="false">${icon('menu')}</button></div></div></header>`
+<button id="menu" class="control" aria-controls="primaryNav" aria-label="Menu" aria-expanded="false">${icon('menu')}</button></div></div></header>`
 function atlas(prov){
- const positions=[[1515,707],[1258,820],[1175,643],[939,454],[718,559],[626,304],[386,291]]
+ const positions=[[1535,733],[1258,841],[1195,651],[941,451],[718,564],[624,300],[385,303]]
  const vb=prov?maps[prov][1]:[237,58,1485,858]
- const pad=prov?5:30
+ const pad=prov?6:24
  const view=[vb[0]-pad,vb[1]-pad,vb[2]+2*pad,vb[3]+2*pad]
  const district=prov?.includes('.')
  const units=district?m.filter(a=>a.districtId==prov):prov?d.filter(a=>a.provinceId===prov):p
  const paths=units.map(a=>maps[a.id][0]).join('')
  return `<svg class="atlas" viewBox="${view.join(' ')}" aria-label="${t('नेपालको नक्सा','Map of Nepal')}">
  <defs><clipPath id="cut"><path d="${paths}"/></clipPath></defs>
- <g fill="#233922" stroke="#bd9d57" stroke-width="${district?.4:2}"><path transform="translate(0,${prov?vb[2]*.006:10})" d="${paths}"/><path transform="translate(0,${prov?vb[2]*.003:5})" d="${paths}"/></g>
- <g clip-path="url(#cut)"><image href="terrain.webp" width="1792" height="1280" preserveAspectRatio="none"/><path d="${d.map(a=>maps[a.id][0]).join('')}" stroke="#fff7c945" fill="none" stroke-width="1.6"/></g>
+ <path class="mapbase" transform="translate(0,${prov?vb[2]*.005:10})" d="${paths}"/>
  ${units.map((a,i)=>{
  let [x,y]=positions[i]||[0,0]
- return `<a class="maplink" href="#${district?"local":"list"}/${a.id}" data-place="${a.id}" aria-label="${name(a)}"><title>${name(a)}</title><path class="zone" style="stroke-width:${district?.5:prov?1.2:2.8}" d="${maps[a.id][0]}"/>
- ${prov?'':`<g transform="translate(${x},${y})"><circle r="24" fill="#f5cd753f"/><circle r="13" fill="#ffca65" stroke="#fff7d6" stroke-width="4"/><text y="60" text-anchor="middle">${name(a)}</text></g>`}</a>`
- }).join('')}</svg>`
+ return `<a class="maplink tone${i%7}" href="#${district?'local':'list'}/${a.id}" data-place="${a.id}" aria-label="${name(a)}"><title>${name(a)}</title><path class="zone" style="stroke-width:${district?.55:prov?1.5:4}" d="${maps[a.id][0]}"/>
+ ${prov?'':`<text x="${x}" y="${y}" text-anchor="middle">${name(a)}</text>`}</a>`
+ }).join('')}
+ ${prov?'':`<path class="districtLine" d="${d.map(a=>maps[a.id][0]).join('')}"/>`}</svg>`
 }
+const panelNews=mode=>noticeList(feed().filter(v=>mode==='all'||v.cat===Number(mode)).slice(0,4))
 function home(){
- const stats=[['map',7,'प्रदेश','Provinces','provinces'],['layers',77,'जिल्ला','Districts','districts'],['building-2',293,'नगरपालिका','Urban areas','list/all/urban'],['house',460,'गाउँपालिका','Rural areas','list/all/rural']]
- return `<div class="hero">
- <div class="intro"><div class="eyebrow">${t('नेपालका ७५३ स्थानीय तह','753 local governments of Nepal')}</div>
- <h1>${t('मेरो पालिका,','My palika,')}<br><span>${t('मेरो जानकारी।','my updates.')}</span></h1>
- <p>${t('बजेट, योजना, जनप्रतिनिधि र स्थानीय सूचना एकै ठाउँमा।','Explore budgets, local leaders, plans and notices.')}</p>
- <div class="searchbox"><form class="search">${icon('search')}<input id="q" autocomplete="off" aria-label="Search" placeholder="${t('पालिका वा जिल्ला खोज्नुहोस्...','Find a municipality or district...')}"><button aria-label="Search">${icon('arrow-right')}</button></form><div class="suggest" hidden></div></div>
- <div class="quick">${t('लोकप्रिय खोज','Popular')} ${['kathmandu','pokhara','lalitpur'].map(k=>go('local/'+bySlug(k).id,point(bySlug(k)),'','')).join('')}</div>
+ const stats=[['map',7,'प्रदेश','Provinces','provinces'],['layers',77,'जिल्ला','Districts','districts'],['building-2',293,'नगरपालिका','Municipalities','list/all/urban'],['house',460,'गाउँपालिका','Rural areas','list/all/rural'],['grid-2x2',6743,'वडा','Wards','list']]
+ return `<div class="hero"><div class="intro">
+ <h1>${t('मेरो पालिका,','My palika,')} <span>${t('मेरो जानकारी।','my updates.')}</span></h1>
+ <p>${t('नेपालका ७५३ वटै पालिकाको बजेट, जनप्रतिनिधि र सूचना एकै ठाउँमा।','Find budgets, leaders and notices for all 753 local governments in Nepal.')}</p>
+ <div class="searchbox"><form class="search">${icon('search')}<input id="q" autocomplete="off" aria-label="Search" placeholder="${t('पालिका वा जिल्लाको नाम खोज्नुहोस्','Search for a municipality or district')}"><button aria-label="Search"><span>${t('खोज्नुहोस्','Search')}</span>${icon('arrow-right')}</button></form><div class="suggest" hidden></div></div>
+ <div class="quick"><span>${icon('trend')}${t('लोकप्रिय खोज','Popular')}</span>${['kathmandu','pokhara','lalitpur','bharatpur'].map(k=>go('local/'+bySlug(k).id,point(bySlug(k)),'','')).join('')}</div>
+ </div></div>
+ <div class="stats">${stats.map(([i,num,ne,eng,h],j)=>`<a href="#${h}" class="swatch${j}"><i>${icon(i)}</i><div><strong>${number(num)}</strong><small>${t(ne,eng)}</small></div></a>`).join('')}</div>
+ <div class="spotlight">
+ <section class="panel mapwrap"><div class="sectiontop"><h2>${icon('map')}${t('प्रदेशबाट खोज्नुहोस्','Explore by province')}</h2>${go('map',icon('expand'),'mapbtn','')}</div>
+ <div class="mapstage">${atlas()}</div><div class="mapHelp">${icon('map-pin')}<span></span></div></section>
+ <section class="panel bulletin"><div class="sectiontop"><h2>${icon('megaphone')}${t('पछिल्ला सूचना','Latest notices')}</h2>${go('news',allTitle())}</div>
+ <div class="newsFilter">${[['all',t('सबै','All')],[1,cats()[1]],[0,cats()[0]],[2,cats()[2]],[3,cats()[3]]].map(([i,l])=>`<button data-feed="${i}" aria-pressed="${i==='all'}">${l}</button>`).join('')}</div>
+ <div id="recent">${panelNews('all')}</div></section>
  </div>
- <div class="mapwrap">${atlas()}${go('map',icon('expand')+t('नक्सा हेर्नुहोस्','Explore map'),'pill mapbtn','')}</div></div>
- <div class="stats">${stats.map(([i,num,ne,eng,h])=>`<a href="#${h}"><i>${icon(i)}</i><div><strong>${n(num)}</strong><small>${t(ne,eng)}</small></div></a>`).join('')}</div>
  <section class="explore"><div class="sectiontop"><h2>${t('एकै नजरमा','Quick access')}</h2>${go('data',t('देशभरको तथ्याङ्क','Explore national data'))}</div>${shortcuts()}</section>
- ${provinces()}
- <section>${title(t('पालिका सूचना','Local notices'),'news',allTitle())}${noticeList(feed().slice(0,5))}</section>`
+ ${provinces()}`
 }
+
 function provinces(){
  return `<section id="provinces">${title(t('प्रदेशअनुसार खोज्नुहोस्','Explore by province'),'list',t('सबै पालिका','All municipalities'))}
  <div class="cards">${p.map(a=>`<a class="photo" href="#list/${a.id}"><img loading="lazy" src="${a.number}.webp" alt=""><span class="circle">${icon('arrow-up-right')}</span><b>${name(a)} ${t('प्रदेश','')}</b><small>${n(count(d,a.id))} ${t('जिल्ला','districts')}　·　${n(count(m,a.id))} ${t('पालिका','local units')}</small></a>`).join('')}
@@ -85,9 +104,17 @@ function search(){
   box.innerHTML=found.map(item).join('')||empty()
   box.hidden=!q.value.trim()
  }
- q.oninput=q.onfocus=show
- q.onkeydown=e=>{if(e.key=='Escape')box.hidden=true;if(e.key=='ArrowDown')box.querySelector('a')?.focus()}
+ q.oninput=q.onfocus=q.onclick=show
+ q.onkeydown=e=>{if(e.key=='Escape')box.hidden=true;if(e.key=='ArrowDown'){e.preventDefault();show();box.querySelector('a')?.focus()}}
  $('.search').onsubmit=e=>{e.preventDefault();if(!q.value.trim())location.hash='list';else box.querySelector('a')?.click()}
+ box.onkeydown=e=>{
+  const links=[...box.querySelectorAll('a')],idx=links.indexOf(e.target)
+  if(['Escape','ArrowDown','ArrowUp'].includes(e.key))e.preventDefault()
+  if(e.key==='Escape'){q.focus();box.hidden=true}
+  if(e.key==='ArrowDown')links[idx+1]?.focus()
+  if(e.key==='ArrowUp')(links[idx-1]||q).focus()
+ }
+ $('.searchbox').onfocusout=e=>{if(!e.currentTarget.contains(e.relatedTarget))box.hidden=true}
  document.onclick=e=>{if(!e.target.closest('.searchbox'))box.hidden=true}
 }
 function directory(id='all',type='all'){
@@ -121,13 +148,18 @@ function feed(){
  const key=v=>{
   if(!v.date)return 0
   const [day,month,year]=v.date.replace('वैशाख','बैशाख').replace('श्रावण','साउन').replace('भाद्र','भदौ').replace('आश्विन','असोज').replace('कार्तिक','कात्तिक').replace('पौष','पुष').replace('पुस','पुष').replace('चैत्र','चैत').replace(',','').replace(/[०-९]/g,d=>'०१२३४५६७८९'.indexOf(d)).split(' ')
-  return year*10000+('बैशाख जेठ असार साउन भदौ असोज कात्तिक मंसिर पुष माघ फागुन चैत'.split(' ').indexOf(month)+1)*100+Number(day)
+  const index='बैशाख जेठ असार साउन भदौ असोज कात्तिक मंसिर पुष माघ फागुन चैत'.split(' ').indexOf(month)
+  return index>=0&&day>0&&day<=32?year*10000+(index+1)*100+Number(day):0
  }
- const lists=Object.entries(news).map(([s,v])=>v.items.map(([label,url,cat,date])=>({s,label,url,cat,date})))
- return cachedFeed=Array.from({length:Math.max(...lists.map(l=>l.length))},(_,i)=>lists.map(l=>l[i]).filter(Boolean)).flat().sort((a,b)=>key(b)-key(a))
+ const lists=Object.entries(news).map(([s,v])=>v.items.map(([label,url,cat,date])=>{
+  const order=key({date})
+  if(date&&!order){label+=date;date=''}
+  return {s,label,url,cat,date,order}
+ }))
+ return cachedFeed=Array.from({length:Math.max(...lists.map(l=>l.length))},(_,i)=>lists.map(l=>l[i]).filter(Boolean)).flat().sort((a,b)=>b.order-a.order)
 }
 function noticeList(rows){
- return rows.length?`<div class="panel notices">${rows.map(a=>`<a class="item" target="_blank" rel="noopener noreferrer" href="${esc(a.url)}"><div class="line"><i class="circle">${icon(ci[a.cat])}</i><div><small>${point(bySlug(a.s))}　·　${cats()[a.cat]}${a.date?'　·　'+esc(a.date):''}</small>${esc(a.label)}</div></div>${icon('arrow-up-right')}</a>`).join('')}</div>`:empty(t('यहाँ अहिले कुनै सूचना भेटिएन।','No notices found here.'))
+ return rows.length?`<div class="panel notices">${rows.map(a=>`<a class="item" title="${esc(a.label)}" target="_blank" rel="noopener noreferrer" href="${esc(a.url)}"><div class="line"><i class="circle swatch${[2,0,1,3,4][a.cat]}">${icon(ci[a.cat])}</i><div><small>${name(bySlug(a.s))} · ${cats()[a.cat]}${a.date?'　·　'+esc(a.date):''}</small><span class="noticeTitle">${esc(a.label)}</span></div></div>${icon('arrow-up-right')}</a>`).join('')}</div>`:empty(t('यहाँ अहिले कुनै सूचना भेटिएन।','No notices found here.'))
 }
 const tabs=(arr,active)=>`<div class="tabs">${arr.map(([url,label],i)=>go(url,label,i==active?'on':'','')).join('')}</div>`
 function notices(c='all',s='all'){
@@ -152,8 +184,8 @@ function finances(tab,arg){
   return `<div class="bar"><div class="row"><b>${t(ne,eng)}</b><span>${money(c)} / ${money(v)} · ${rate}%</span></div><div><i style="width:${100*c/v}%"></i></div></div>`
  }
  return picker+`<div class="sectiontop"><div><h2>${name(a)}</h2><p class="meta">${t('पहिलो तीन महिना · २०८३/०४/०१ देखि २०८३/०७/०१','First quarter · 2083/04/01 to 2083/07/01 BS')}</p></div>${out(report.url,t('मूल रिपोर्ट','Original report'))}</div>
- <div class="panel finance"><div class="summary"><div class="donut" style="background:conic-gradient(var(--gold) 16.67%,#416a4c 0)"><b>${n('16.67')}%</b><small>${t('खर्च','Spent')}</small></div><div><span>${t('जम्मा खर्च','Total spending')}</span><h2 class="gold">${money(report.spend)}</h2><p>${t('वर्षको बजेट','Annual budget')} · ${money(report.total)}</p></div></div>
- <div class="note"><div><b>${t('जम्मा आम्दानी','Total receipts')}</b><h3 class="gold">${money(report.income)}</h3><p>${t('बैंकको पुरानो मौज्दात पनि जोडिएको छ।','Includes the opening bank balance.')}</p></div></div></div>
+ <div class="panel finance"><div class="summary"><div class="donut" style="background:conic-gradient(var(--accent) 16.67%,var(--secondary) 0)"><b>${n('16.67')}%</b><small>${t('खर्च','Spent')}</small></div><div><span>${t('जम्मा खर्च','Total spending')}</span><h2 class="highlight">${money(report.spend)}</h2><p>${t('वर्षको बजेट','Annual budget')} · ${money(report.total)}</p></div></div>
+ <div class="note"><div><b>${t('जम्मा आम्दानी','Total receipts')}</b><h3 class="highlight">${money(report.income)}</h3><p>${t('बैंकको पुरानो मौज्दात पनि जोडिएको छ।','Includes the opening bank balance.')}</p></div></div></div>
  <div class="panel farm"><h3>${t('कति खर्च भयो?','How much was spent?')}</h3><p class="meta">${t('खर्च / वर्षको बजेट · खर्च भएको प्रतिशत','Spending / Annual budget · Share spent')}</p>
  ${report.rows.slice(0,2).map(bar).join('')}<hr><h3>${t('केही शीर्षकको विवरण','Selected items')}</h3>${report.rows.slice(2).map(bar).join('')}<p class="meta">${t('स्रोत · पालिकाको आय र खर्च विवरण, पृष्ठ १ र २','Source · Local income and spending statement, pages 1 and 2')}</p></div>`
 }
@@ -163,14 +195,14 @@ function budget(tab='sector'){
  const total=7152500000
  const w=tab==='ward'
  return `<div class="sectiontop"><div><h2>${name(pk)}</h2><p class="meta">${t('आर्थिक वर्ष २०८३/८४','Fiscal year 2083/84 BS')}</p></div>${out(pdf,t('बजेट पुस्तिका (PDF)','Budget book (PDF)'))}</div>
- <div class="panel finance"><div class="summary"><div class="donut"><b>${n(53)}%</b><small>${t('चालु','Operating')}</small></div><div><span>${t('कुल बजेट','Total budget')}</span><h2 class="gold">${money(total)}</h2><div class="legend"><span>${t('चालु','Operating')} · ${n(53)}%</span> ${money(3780490450)}</div><div class="legend capital"><span>${t('पुँजीगत','Capital')} · ${n(47)}%</span> ${money(3372009550)}</div></div></div>
+ <div class="panel finance"><div class="summary"><div class="donut"><b>${n(53)}%</b><small>${t('चालु','Operating')}</small></div><div><span>${t('कुल बजेट','Total budget')}</span><h2 class="highlight">${money(total)}</h2><div class="legend"><span>${t('चालु','Operating')} · ${n(53)}%</span> ${money(3780490450)}</div><div class="legend capital"><span>${t('पुँजीगत','Capital')} · ${n(47)}%</span> ${money(3372009550)}</div></div></div>
  <div class="note">${icon('info')}<div><b>${t('कति खर्च भयो?','How much was spent?')}</b><p>${t('खर्चको पुष्टि भएको विवरण आउन बाँकी छ। यहाँ छुट्याएको बजेट मात्र देखाइएको छ।','Spending is not yet verified. These figures show the budget only.')}</p></div></div></div>
  ${tabs([['budget',t('कुन काममा कति?','By sector')],['budget/source',t('पैसा कहाँबाट?','Funding sources')],['budget/ward',t('वडा कार्यालय','Ward offices')]],w?2:tab=='source'?1:0)}
  <div class="panel">${w?`<div class="sectiontop"><h3>${t('वडा कार्यालयको बजेट','Ward office budgets')}</h3><button class="link" id="download">${icon('download')} CSV</button></div>
- <p class="meta">${t('वडा ८ को जम्मा रकम चालु र पुँजीगतको जोडभन्दा रु १,००० बढी छ। पुस्तिकाकै रकम देखाइएको छ।','The printed total for ward 8 is Rs 1,000 above the sum of its two columns. All values follow the source.')}</p><div class="tablewrap"><table><thead><tr>${[t('वडा','Ward'),t('चालु','Operating'),t('पुँजीगत','Capital'),t('जम्मा','Total')].map(x=>'<th>'+x+'</th>').join('')}</tr></thead><tbody>${wards.map((row,i)=>'<tr><td>'+n(i+1)+'</td>'+row.map(x=>'<td>'+money(x)+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`:
+ <p class="meta">${t('वडा ८ को जम्मा रकम चालु र पुँजीगतको जोडभन्दा रु १,००० बढी छ। पुस्तिकाकै रकम देखाइएको छ।','The printed total for ward 8 is Rs 1,000 above the sum of its two columns. All values follow the source.')}</p><div class="tablewrap" tabindex="0" role="region" aria-label="${t('वडा बजेट','Ward budgets')}"><table><thead><tr>${[t('वडा','Ward'),t('चालु','Operating'),t('पुँजीगत','Capital'),t('जम्मा','Total')].map(x=>'<th>'+x+'</th>').join('')}</tr></thead><tbody>${wards.map((row,i)=>'<tr><td>'+n(i+1)+'</td>'+row.map(x=>'<td>'+money(x)+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`:
  (tab=='source'?sources:labels).map(([ne,eng,v])=>`<div class="bar"><div class="row"><b>${t(ne,eng)}</b><span>${money(v)} · ${n((v/total*100).toFixed(1))}%</span></div><div><i style="width:${v/total*100}%"></i></div></div>`).join('')}
  <div class="meta">${t('स्रोत · पोखरा महानगरपालिका, पृष्ठ','Source · Pokhara, page')} ${n(w?'7–9':tab=='source'?'5':'194–195')}</div></div>
- <div class="panel farm"><h3 class="line">${icon('sprout')}${t('कृषिका लागि कति?','What about farming?')}</h3><p>${t('आर्थिक विकासभित्र कृषिमा','The economic growth budget includes')} <b class="gold">${money(55154000)}</b> ${t('र पशुपन्छीमा','for crops and')} <b class="gold">${money(18865000)}</b> ${t('छुट्याइएको छ।','for livestock.')}</p>${go('news/0',t('सबै कृषि सूचना','All farming notices'))}</div>`
+ <div class="panel farm"><h3 class="line">${icon('sprout')}${t('कृषिका लागि कति?','What about farming?')}</h3><p>${t('आर्थिक विकासभित्र कृषिमा','The economic growth budget includes')} <b class="highlight">${money(55154000)}</b> ${t('र पशुपन्छीमा','for crops and')} <b class="highlight">${money(18865000)}</b> ${t('छुट्याइएको छ।','for livestock.')}</p>${go('news/0',t('सबै कृषि सूचना','All farming notices'))}</div>`
 }
 function placeOptions(rows,id,prefix=''){
  return [...rows].sort((a,b)=>name(a).localeCompare(name(b),t('ne','en'))).map(x=>`<option value="${prefix+x.id}" ${selected(id===x.id)}>${name(x)} · ${name(byId[x.districtId])}</option>`).join('')
@@ -193,7 +225,7 @@ const labelsNe={
 }
 function ratioBar(label,value,total,desc){
  const share=value*100/total
- return `<div class="bar"><div class="row"><b>${esc(label)}</b><span>${desc} · <b class="gold">${n(+share.toFixed(1))}%</b></span></div><div><i style="width:${Math.min(100,share)}%"></i></div></div>`
+ return `<div class="bar"><div class="row"><b>${esc(label)}</b><span>${desc} · <b class="highlight">${n(+share.toFixed(1))}%</b></span></div><div><i style="width:${Math.min(100,share)}%"></i></div></div>`
 }
 function accounts(a){
  const {audit,docs=[],links=[]}=places[a.id],{cash,sector,capital,pdf:link}=audit||{}
@@ -204,8 +236,8 @@ function accounts(a){
  if(!audit&&!docLinks)return `<p class="meta">${t('यस पालिकाको खर्च रिपोर्ट पुष्टि भएको छैन।','No verified spending report for this municipality.')}</p>`
  return `${docLinks}${audit?`<div class="panel accounts">
  <div class="sectiontop"><h3>${t('महालेखापरीक्षकको रिपोर्ट','Auditor General’s report')} · ${fy()}</h3>${out(link,t('पूरा PDF','Full PDF'))}</div>
- ${sector?`<div class="summary"><div class="donut" style="background:conic-gradient(var(--gold) ${sector[1]*100/sector[0]}%,#416a4c 0)"><b>${n((sector[1]*100/sector[0]).toFixed(1))}%</b><small>${t('खर्च','Spent')}</small></div>
- <div><small>${t('क्षेत्रगत खर्च','Sector spending')}</small><h2 class="gold">${money(sector[1])}</h2>${t('बजेट','Budget')} · ${money(sector[0])}</div></div>
+ ${sector?`<div class="summary"><div class="donut" style="background:conic-gradient(var(--accent) ${sector[1]*100/sector[0]}%,var(--secondary) 0)"><b>${n((sector[1]*100/sector[0]).toFixed(1))}%</b><small>${t('खर्च','Spent')}</small></div>
+ <div><small>${t('क्षेत्रगत खर्च','Sector spending')}</small><h2 class="highlight">${money(sector[1])}</h2>${t('बजेट','Budget')} · ${money(sector[0])}</div></div>
  <div class="sectiontop"><h3>${t('कुन क्षेत्रमा कति?','Spending by sector')}</h3>${page(sector[2])}</div>
  <p class="meta">${t('खर्च / बजेट · बजेटको कति प्रतिशत खर्च भयो','Spent / budget · share of budget spent')}</p>
  ${sector[3].map(([ne,eng,b,c])=>ratioBar(t(labelsNe[eng]||ne,eng||ne),c,b,money(c)+' / '+money(b))).join('')}`:''}
@@ -218,7 +250,7 @@ function accounts(a){
 }
 function winner([ne,eng,votes,party],role){
  const [np,ep]=parties[party]
- return `<div class="winner"><small>${role}</small><h3>${esc(t(ne,eng||ne))}</h3>${esc(t(np,ep||np))}<div class="gold">${votes==null?t('निर्विरोध','Unopposed'):number(votes)+t(' मत',' votes')}</div></div>`
+ return `<div class="winner"><small>${role}</small><h3>${esc(t(ne,eng||ne))}</h3>${esc(t(np,ep||np))}<div class="highlight">${votes==null?t('निर्विरोध','Unopposed'):number(votes)+t(' मत',' votes')}</div></div>`
 }
 function regionSummary(key){
  const [hh,pop,male,female,institutional]=totals[key]
@@ -317,7 +349,7 @@ function marketPage(){
 function priceRows(){
  const q=norm($('#crop').value), order=Number($('#priceOrder').value)
  const records=market.prices.filter(v=>norm(v[0]).includes(q)).sort((a,b)=>order*(a[3]-b[3]))
- $('#prices').innerHTML=records.length?`<div class="tablewrap"><table><thead><tr>${[t('कृषि उपज र एकाइ','Produce and unit'),t('न्यूनतम','Low'),t('अधिकतम','High'),t('औसत','Average')].map(s=>'<th>'+s+'</th>').join('')}</tr></thead><tbody>${records.map(([title,...values])=>`<tr><td>${esc(title)}</td>${values.map(v=>'<td>'+money(v)+'</td>').join('')}</tr>`).join('')}</tbody></table></div>`:empty()
+ $('#prices').innerHTML=records.length?`<div class="tablewrap" tabindex="0" role="region" aria-label="${t('थोक मूल्य','Wholesale prices')}"><table><thead><tr>${[t('कृषि उपज र एकाइ','Produce and unit'),t('न्यूनतम','Low'),t('अधिकतम','High'),t('औसत','Average')].map(s=>'<th>'+s+'</th>').join('')}</tr></thead><tbody>${records.map(([title,...values])=>`<tr><td>${esc(title)}</td>${values.map(v=>'<td>'+money(v)+'</td>').join('')}</tr>`).join('')}</tbody></table></div>`:empty()
 }
 function downloadData(a){
  const fields=['Ward (0 = all)','Households','Population','Male','Female','Literacy 5+ (%)','On-site tap (HH)','Electric lighting (HH)','No toilet (HH)','Internet (HH)','Age 0-14','Age 15-64','Age 65+','Employed','Employed in agriculture','Non-agricultural employment']
@@ -335,7 +367,7 @@ function community(a,w){
  const ward=t('वडा ','Ward ')+n(w)
  return `<div class="figures">${[[t('जनसंख्या','Population'),number(pop)],[t('घरपरिवार','Households'),number(hh)],[t('महिला','Female'),number(female)],[t('पुरुष','Male'),number(male)]].map(v=>metric(...v)).join('')}</div>
  <div class="split">
- <div><small>${t('साक्षरता · ५ वर्ष र माथि','Literacy · ages 5 and up')}</small><h2 class="gold">${n(literacy)}%</h2>
+ <div><small>${t('साक्षरता · ५ वर्ष र माथि','Literacy · ages 5 and up')}</small><h2 class="highlight">${n(literacy)}%</h2>
  ${w?winner(data.officials[w+1],ward+' · '+t('वडाध्यक्ष (२०७९ को नतिजा)','Chair (2079 election)')):''}
  </div><div><h3>${t('घरपरिवारमा सुविधा','Household facilities')}</h3>
  ${[[t('घर परिसरमा धारा','Tap on premises'),tap],[t('बत्तीका लागि बिजुली','Electric lighting'),light],[t('इन्टरनेट','Internet'),net],[t('शौचालय छैन','No toilet'),noToilet]].map(([label,v])=>ratioBar(label,v,hh,number(v)+t(' घरपरिवार',' households'))).join('')}</div></div> <div class="demography">
@@ -343,7 +375,7 @@ function community(a,w){
  <div class="ages">${[young,working,senior].map(v=>`<i style="width:${v/pop*100}%"></i>`).join('')}</div>
  ${[young,working,senior].map((v,i)=>`<div class="ageLine"><span>${[t('०–१४ वर्ष','0–14 years'),t('१५–६४ वर्ष','15–64 years'),t('६५ वर्ष वा बढी','65 or older')][i]}</span><b>${number(v)} · ${pct(v,pop)}</b></div>`).join('')}</div>
  <div><h3>${t('कृषि र रोजगारी','Farming and employment')}</h3>
- <div class="row agriculture"><div class="donut" style="background:conic-gradient(var(--gold) ${farm/jobs*100}%,#40644c 0)"><b>${pct(farm,jobs)}</b><small>${t('कृषि','Farming')}</small></div>
+ <div class="row agriculture"><div class="donut" style="background:conic-gradient(var(--accent) ${farm/jobs*100}%,var(--secondary) 0)"><b>${pct(farm,jobs)}</b><small>${t('कृषि','Farming')}</small></div>
  <div><small>${t('काम गर्ने व्यक्ति','Employed people')}</small><h3>${number(jobs)}</h3>${t('कृषि','Agriculture')} · ${number(farm)}<br>${t('गैरकृषि','Non-agriculture')} · ${number(other)}</div></div>
  <div class="line">${go('market',t('कृषि बजार','Farm market'))}${news[a.feed||a.slug]?go('news/0/'+(a.feed||a.slug),t('कृषि सूचना','Farm notices')):''}</div></div></div>
  <div class="row exports"><button class="link" id="downloadCensus">${icon('download')}${t('सबै वडाको CSV','All wards CSV')}</button>${go('compare/'+a.id,t('अर्को पालिकासँग तुलना','Compare with another place'))}</div>
@@ -399,17 +431,34 @@ function sources(){
  ${out(pdf,'Pokhara · 2083/84 BS · PDF')}
  <h3>${t('सूचना जाँचेको समय','Notice checks')}</h3><p>${t('हरेक ६ घण्टामा जाँच गर्ने तालिका छ। पछिल्लो सफल जाँचको समय तल छ। शीर्षकका आधारमा सूचना छुट्याइएकाले केही फरक पर्न सक्छ।','Checks are scheduled every six hours. Last successful checks are below. Categories are inferred from titles and may be inaccurate.')}</p>
  ${Object.entries(news).map(([k,v])=>`<div class="item">${out(bySlug(k).web,point(bySlug(k)))} <small>${new Date(v.time).toLocaleString('en-GB',{timeZone:'Asia/Kathmandu'})} NPT</small></div>`).join('')}
+ <h3>${t('चित्र र फोटो','Illustrations and photos')}</h3>
+ <p>${t('गृहपृष्ठको बिहान र रातको चित्र एआईबाट बनाइएको हो। पालिकाका पानामा प्रदेशको प्रतिनिधि फोटो देखाइएको छ।','The two homepage illustrations were created with AI. Profile banners show representative scenes from each province.')}</p>
  <h3>Wikimedia Commons</h3><p>Photos resized and shown with crops and overlays. Derivatives retain the linked licenses.</p>
  ${['Utsab Raj Giri','Rdevany','Abhishek Dutta, chromatic correction by uploader','Bijay Chaurasia','PageantUpdatess','Bibek Raj Pandeya','Aadesh Baniya','Rajanmaharjan'].map((x,i)=>{let v=i===1?'by-sa/3.0':i===2?'by/3.0':'by-sa/4.0';return `<div class="item">${out(photos[i],x)}${out('https://creativecommons.org/licenses/'+v+'/','CC '+v.toUpperCase())}</div>`}).join('')}
  ${out('licenses.txt','Software, font & icon licenses')}</div>`
 }
-function render(reset=true){
+let places, parties, totals, profileLoad
+async function render(reset=true){
  const [k='home',id,arg]=(location.hash.slice(1)||'home').replace(/[^A-Za-z0-9.\/-]/g,'').split('/')
+ if(['list','local','compare','data','budget'].includes(k)&&!places){
+  const route=location.hash
+  app.setAttribute('aria-busy','true')
+  try{
+   profileLoad??=fetch('profiles.json?v=4').then(res=>res.json())
+   ;({places,parties,totals}=await profileLoad)
+  }catch{
+   profileLoad=null
+   if(route===location.hash)app.innerHTML='<button class="pill retry">'+t('फेरि प्रयास गर्नुहोस्','Retry')+'</button>'
+   if($('.retry'))$('.retry').onclick=()=>render()
+   return
+  }finally{app.removeAttribute('aria-busy')}
+  if(route!==location.hash)return
+ }
  let h=navs().find(([u])=>u===k)?.[1],content=''
  document.onclick=null
  if(k==='home') content=home()
  else if(k==='list'){
-  const area=byId[id]
+  const area=totals[id]&&byId[id]
   if(area)h=name(area)+' · '+t('पालिका','Local units')
   content=(area?`<div class="provinceBanner"><img src="${area.id[1]}.webp" alt=""><div>${atlas(id)}<span class="mapLabel"></span></div></div>${regionSummary(id)}`:'')+directory(id,arg)
  }else if(k==='local'&&byId[id]?.districtId)content=local(byId[id],arg)
@@ -420,7 +469,10 @@ function render(reset=true){
  else if(k==='market'){h=t('कृषि बजार','Farm market');content=marketPage()}
  else if(k==='saved'){
   h=t('मेरो पालिका','Saved places')
-  content=`<div class="grid">${saved.map(i=>byId[i]).filter(Boolean).map(item).join('')||empty(t('पालिकाको पाना खोलेर “सेभ गर्नुहोस्” थिच्नुहोस्।','Open a local page and select Save.'))}</div>${go('list',t('पालिका खोज्नुहोस्','Find a place'))}`
+  const myFeed=feed().filter(v=>saved.includes(bySlug(v.s).id))
+  content=`<div class="grid">${saved.map(i=>byId[i]).filter(Boolean).map(item).join('')||empty(t('पालिकाको पाना खोलेर “सेभ गर्नुहोस्” थिच्नुहोस्।','Open a local page and select Save.'))}</div>${go('list',t('पालिका खोज्नुहोस्','Find a place'))}
+  ${saved.length>1?go('compare/'+saved.slice(0,2).join('/'),t('सेभ गरेका पालिका दाँज्नुहोस्','Compare saved places')):''}
+  ${saved.length?'<section>'+title(t('मेरो पालिकाका सूचना','Notices from saved places'))+noticeList(myFeed.slice(0,20))+'</section>':''}`
  }else if(k==='districts'){
   h=t('सबै जिल्ला','All districts');content=p.map(a=>`<section>${title(name(a),'list/'+a.id,allTitle())}<div class="grid">${d.filter(b=>b.provinceId==a.id).map(item).join('')}</div></section>`).join('')
  }else if(k==='provinces')content=provinces()
@@ -431,25 +483,62 @@ function render(reset=true){
  else{location.replace('#home');return}
  document.documentElement.lang=t('ne','en')
  document.title=(h||byId[id]&&name(byId[id])||'Palika Khoj')+' · पालिका खोज'
- app.innerHTML=header(k)+`<main class="wrap ${k=='home'?'':'inside'}">${k=='home'?'':`<div class="crumb">${go('home',icon('arrow-left')+t('गृहपृष्ठ','Home'),'line','')}${k=='local'?' / '+go('list',t('पालिका सूची','Directory'),'',''):''}</div>${h?'<h1>'+h+'</h1>':''}`}${content}</main>
+ app.innerHTML=header(k)+`<main class="wrap ${k=='home'?'landing':'inside'}">${k=='home'?'':`<div class="crumb">${go('home',icon('arrow-left')+t('गृहपृष्ठ','Home'),'line','')}${k=='local'?' / '+go('list',t('पालिका सूची','Directory'),'',''):''}</div>${h?'<h1>'+h+'</h1>':''}`}${content}</main>
  <footer class="wrap foot"><div>© Palika Khoj　·　${t('स्वतन्त्र नागरिक परियोजना, सरकारी वेबसाइट होइन।','Independent civic project. Not a government website.')}</div>${go('sources',icon('info')+t('स्रोत र जानकारी','Sources & credits'),'','')}</footer>`
- $('#lang').onclick=()=>{en=!en;localStorage.lang=en?'en':'ne';render(false)}
- $('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('.nav').classList.toggle('open'))
- $('.nav').onclick=()=>$('.nav').classList.remove('open')
+ setMode(document.documentElement.dataset.theme)
+ $('#mode').onclick=()=>{
+  const mode=document.documentElement.dataset.theme==='dark'?'light':'dark'
+  setMode(mode)
+  localStorage.setItem(themeKey,mode)
+ }
+ const closeNav=()=>{$('.nav').classList.remove('open');$('#menu').setAttribute('aria-expanded','false')}
+ document.onkeydown=e=>{
+  if(e.key==='Escape'&&$('.nav').classList.contains('open')){closeNav();$('#menu').focus()}
+  if(e.key==='/'&&$('#q')&&!e.target.matches('input,select,textarea')){e.preventDefault();$('#q').focus()}
+ }
+ $('#lang').onclick=async()=>{
+  const fields=[...app.querySelectorAll('input[id],#priceOrder,#provinceSelect,#topic')].map(x=>[x.id,x.value])
+  const category=$('[data-feed][aria-pressed=true]')?.dataset.feed
+  en=!en;localStorage.lang=en?'en':'ne'
+  await render(false)
+  for(const [id,value] of fields){
+   const el=document.getElementById(id)
+   if(!el||!value)continue
+   el.value=value
+   if(id!=='q')el.dispatchEvent(new Event(el.tagName==='SELECT'?'change':'input'))
+  }
+  if(category)document.querySelector('[data-feed="'+category+'"]')?.click()
+  $('#lang').focus({preventScroll:true})
+ }
+ $('#menu').onclick=()=>{
+  const open=$('.nav').classList.toggle('open')
+  $('#menu').setAttribute('aria-expanded',open)
+  if(open)$('.nav a').focus()
+ }
+ $('.nav').onclick=closeNav
  if(k=='home'){
   search()
+  const help=$('.mapHelp span')
+  const prompt=t('नक्सामा प्रदेश छान्नुहोस्','Select a province on the map')
+  help.textContent=prompt
+  $('.mapbtn').setAttribute('aria-label',t('नक्सा ठूलो बनाउनुहोस्','Expand map'))
   document.querySelectorAll('.maplink').forEach(link=>{
    const unit=byId[link.dataset.place]
-   link.onfocus=link.onmouseenter=()=>{
-    const text=name(unit)+' · '+n(count(d,unit.id))+t(' जिल्ला',' districts')+' · '+n(count(m,unit.id))+t(' पालिका',' municipalities')
-    $('.mapbtn').innerHTML=icon('map-pin')+text
-    $('.mapbtn').href='#list/'+unit.id
-   }
-   link.onblur=link.onmouseleave=()=>{
-    $('.mapbtn').innerHTML=icon('expand')+t('नक्सा हेर्नुहोस्','Explore map')
-    $('.mapbtn').href='#map'
-   }
+   link.onfocus=link.onmouseenter=()=>help.textContent=name(unit)+' · '+n(count(d,unit.id))+t(' जिल्ला',' districts')+' · '+n(count(m,unit.id))+t(' पालिका',' municipalities')
+   link.onblur=link.onmouseleave=()=>help.textContent=prompt
   })
+  const filters=document.querySelectorAll('[data-feed]')
+  filters.forEach(button=>button.onclick=()=>{
+   filters.forEach(a=>a.setAttribute('aria-pressed',a===button))
+   const category=button.dataset.feed
+   $('#recent').innerHTML=panelNews(category)
+   $('.bulletin .sectiontop a').href='#news/'+category
+  })
+ }
+ const otherClick=document.onclick
+ document.onclick=e=>{
+  otherClick?.(e)
+  if(!e.target.closest('header'))closeNav()
  }
  if(k=='list'){
   bindList(id,arg)

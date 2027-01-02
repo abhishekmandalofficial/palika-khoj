@@ -49,3 +49,11 @@ The [data explorer](https://abhishekmandalofficial.github.io/palika-khoj/#data) 
 - [Kalimati Market Development Board](https://kalimatimarket.gov.np/) daily wholesale prices for Kathmandu, preserving units and the board’s published BS date. The notice schedule also checks for price changes. These figures do not represent prices in each municipality.
 
 The NSO [population table](https://censusresults.nsonepal.gov.np/files/longform-dataset/Indv01_PopulationBySex.csv) reports 239,098 institutional residents in separate district records. National, provincial and district figures include them. Ward and municipal figures exclude that separate group. The full CSV archive is also available from the data explorer.
+
+## Display and navigation
+
+The homepage has separate AI-generated dawn and night illustrations. The first visit follows the device's preferred color scheme. The header toggle overrides that setting locally. The interface uses Anek Devanagari and Manrope. Saved municipalities and display preferences stay on the current browser.
+
+Press `/` on the homepage to focus search. Use the up and down arrows to navigate matches, Enter to open one, or Escape to dismiss the list. The saved page shows recent notices from selected municipalities. The province map and the text directory provide alternative navigation routes.
+
+For the browser checks, run `node theme-qa.cjs` alongside the other two QA scripts. It exercises color scheme defaults and persistence, filtering, keyboard navigation, saving, the mobile menu and language switching.

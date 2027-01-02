@@ -29,7 +29,7 @@ if __name__ == '__main__':
     assert set(read('locals')) == {x['id'] for x in geo['m']}
     assert set(read('maps')) == {x['id'] for k in 'pd' for x in geo[k]}
     assert len(read('wards')) == 33
-    for asset in ['index.html', 'app.js', 'style.css', 'terrain.webp', 'anek.woff2',
+    for asset in ['index.html', 'app.js', 'style.css', 'dawn.webp', 'night.webp', 'terrain.webp', 'anek.woff2',
                   'manrope.woff2', 'photos.txt', 'mark.svg', 'noise.svg', 'licenses.txt',
                   'spending.js', 'icons.json'] + [f'{i}.webp' for i in range(8)]:
         assert (root / asset).stat().st_size > 0, asset
